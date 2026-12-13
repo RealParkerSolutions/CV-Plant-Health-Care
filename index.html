@@ -1,0 +1,1707 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Central Valley Plant Health Care Home</title>
+<!-- GHL EXTERNAL TRACKING SCRIPT — INSERT HERE -->
+<meta name="description" content="Plant and soil health care for trees, landscapes and orchards. We assess root-zone and site conditions before removal or replacement. Serving Fresno, Clovis and the Central Valley.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* Layout concept: the page reads like a soil profile, top to bottom.
+   Canopy-light hero copy on deep green, then cream "topsoil" sections,
+   the dark philosophy band, and a deep-green closing horizon. One brand, single light theme by choice. */
+:root{
+  color-scheme: light;
+  /* Brand palette (approved) */
+  --green:#184A3A;        /* Primary / Deep Soil Green */
+  --sage:#7E9873;         /* Sage */
+  --clay:#C66A42;         /* Central Valley Clay (accent) */
+  --cream:#F7F3E8;        /* Warm Cream */
+  --charcoal:#202824;     /* Soil Charcoal */
+  --white:#FFFFFF;
+  /* Derived tints/shades of the approved palette (no new hues) */
+  --clay-ink:#B4562F;     /* clay deepened for AA text contrast on buttons */
+  --clay-ink-hover:#9C4826;
+  --clay-on-dark:#E39A76; /* clay lightened for use on deep green */
+  --sage-ink:#566E4C;     /* sage deepened for small text on cream */
+  --sage-light:#B9C8AE;   /* sage lightened for text on deep green */
+  --sage-wash:#E6EADD;    /* sage panel */
+  --cream-deep:#EFE8D6;   /* cream panel */
+  --green-deep:#123A2D;
+  --muted:#4F5A53;        /* body-secondary text on cream */
+  --line:rgba(32,40,36,.14);
+  --line-strong:rgba(32,40,36,.28);
+  --line-dark:rgba(247,243,232,.18);
+  --soil-1:#EAD8C6; --soil-2:#D9B89C; --soil-3:#C49A79; --soil-dot:#A97C5B;
+
+  /* Type */
+  --font: "Poppins", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --fs-h1: clamp(2rem, 1.15rem + 3.6vw, 3.75rem);
+  --fs-h2: clamp(1.625rem, 1.1rem + 2vw, 2.625rem);
+  --fs-h3: clamp(1.125rem, 1rem + .4vw, 1.3125rem);
+  --fs-lead: clamp(1.0625rem, 1rem + .35vw, 1.25rem);
+  --fs-body: 1.0625rem;
+  --fs-small: .9375rem;
+  --fs-eyebrow: .8125rem;
+
+  /* Space & shape */
+  --gutter: clamp(16px, 4vw, 48px);
+  --section: clamp(4rem, 2.6rem + 5vw, 7.5rem);
+  --radius: 14px;
+  --radius-lg: 28px;
+  --maxw: 1200px;
+  --header-h: 72px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+body{
+  margin:0; background:var(--cream); color:var(--charcoal);
+  font-family:var(--font); font-size:var(--fs-body); line-height:1.65; font-weight:400;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:60; background:var(--cream)}
+img,svg{max-width:100%}
+h1,h2,h3{margin:0; text-wrap:balance; color:inherit}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--clay); outline-offset:3px; border-radius:6px}
+.sr-only{position:absolute!important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.skip{position:absolute; left:-999px; top:8px; z-index:100; background:var(--green); color:var(--cream); padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600}
+.skip:focus{left:max(16px, env(safe-area-inset-left,0px))}
+
+.wrap{
+  max-width:calc(var(--maxw) + 2 * var(--gutter)); margin-inline:auto;
+  padding-left:max(var(--gutter), 16px, env(safe-area-inset-left, 0px));
+  padding-right:max(var(--gutter), 16px, env(safe-area-inset-right, 0px));
+}
+.band{padding-block:var(--section); position:relative}
+[id]{scroll-margin-top:calc(var(--header-h) + 16px + env(safe-area-inset-top, 0px))}
+[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+
+.eyebrow{
+  display:inline-flex; align-items:center; gap:.6em;
+  font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--sage-ink);
+}
+.eyebrow{align-items:flex-start; line-height:1.5}
+.eyebrow::before{content:""; width:22px; height:2px; background:var(--clay); border-radius:2px; flex:none; margin-top:.7em}
+.on-dark .eyebrow{color:var(--sage-light)}
+.on-dark .eyebrow::before{background:var(--clay-on-dark)}
+.h2{font-size:var(--fs-h2); font-weight:700; line-height:1.15; letter-spacing:-.015em; color:var(--green)}
+.on-dark .h2{color:var(--cream)}
+.lead{font-size:var(--fs-lead); line-height:1.6}
+.prose{display:grid; gap:1.1em; max-width:62ch}
+.muted{color:var(--muted)}
+
+/* Buttons */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:.55em;
+  min-height:52px; padding:.85em 1.5em; border-radius:10px;
+  font:600 1rem/1.2 var(--font); text-decoration:none; text-align:center; cursor:pointer;
+  border:2px solid transparent; transition:background-color .18s, border-color .18s, color .18s, transform .18s;
+}
+.btn svg{width:18px; height:18px; flex:none}
+.btn-primary{background:var(--clay-ink); color:var(--white)}
+.btn-primary:hover{background:var(--clay-ink-hover)}
+.btn-ghost{background:transparent; color:var(--green); border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:var(--green); background:rgba(24,74,58,.05)}
+.on-dark .btn-ghost{color:var(--cream); border-color:rgba(247,243,232,.4)}
+.on-dark .btn-ghost:hover{border-color:var(--cream); background:rgba(247,243,232,.06)}
+.text-link{
+  display:inline-flex; align-items:center; gap:.45em; min-height:44px;
+  font-weight:600; color:var(--green); text-decoration:none; border-bottom:2px solid transparent;
+}
+.text-link span{border-bottom:2px solid rgba(198,106,66,.55); padding-bottom:1px; transition:border-color .18s}
+.text-link:hover span{border-color:var(--clay)}
+.text-link svg{width:18px; height:18px; transition:transform .18s}
+.text-link:hover svg{transform:translateX(3px)}
+
+/* Photo placeholders: obvious to the team, visually contained */
+.ph{
+  --ph-a:#9EAF94; --ph-b:#7E9873;
+  position:relative; overflow:hidden; border-radius:var(--radius);
+  background:
+    repeating-linear-gradient(135deg, rgba(255,255,255,.07) 0 2px, transparent 2px 14px),
+    linear-gradient(160deg, var(--ph-a), var(--ph-b));
+  display:flex; align-items:flex-end; max-width:100%;
+}
+.ph-icon{position:absolute; top:50%; left:50%; width:44px; height:44px; transform:translate(-50%,-60%); color:rgba(255,255,255,.7)}
+.ph-label{
+  position:relative; margin:14px; padding:7px 11px 7px 9px; border-radius:7px;
+  background:rgba(32,40,36,.72); color:#F7F3E8; font-size:.6875rem; font-weight:600; letter-spacing:.06em;
+  line-height:1.35; text-transform:uppercase; display:inline-flex; gap:7px; align-items:flex-start; max-width:calc(100% - 28px);
+}
+.ph-label svg{width:13px; height:13px; flex:none; margin-top:1px}
+
+/* ========== Header ========== */
+.site-header{
+  position:sticky; top:env(safe-area-inset-top,0px); z-index:50;
+  background:rgba(247,243,232,.94); backdrop-filter:saturate(1.2) blur(10px); -webkit-backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex; align-items:center; gap:24px; min-height:var(--header-h)}
+.wordmark{display:inline-flex; flex-direction:column; text-decoration:none; color:var(--green); line-height:1.1; margin-right:auto; padding-block:6px}
+.wordmark .wm-top{font-size:.6875rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--sage-ink)}
+.wordmark .wm-main{font-size:1.125rem; font-weight:700; letter-spacing:-.01em}
+.nav{display:flex; align-items:center; gap:4px}
+.nav > a, .nav-drop > button{
+  display:inline-flex; align-items:center; gap:6px; min-height:44px; padding:0 14px; border-radius:8px;
+  font:500 .9375rem/1 var(--font); color:var(--charcoal); text-decoration:none; background:none; border:0; cursor:pointer;
+}
+.nav > a:hover, .nav-drop > button:hover, .nav-drop > button[aria-expanded="true"]{background:rgba(24,74,58,.07); color:var(--green)}
+.nav-drop{position:relative}
+.nav-drop button svg{width:14px; height:14px; transition:transform .18s}
+.nav-drop button[aria-expanded="true"] svg{transform:rotate(180deg)}
+.drop-panel{
+  position:absolute; top:calc(100% + 8px); left:0; width:300px; padding:8px; border-radius:12px;
+  background:var(--white); border:1px solid var(--line); box-shadow:0 18px 40px -18px rgba(32,40,36,.35);
+}
+.drop-panel a{display:block; padding:12px 14px; border-radius:8px; text-decoration:none; font-weight:500; font-size:.9375rem; color:var(--charcoal)}
+.drop-panel a:hover{background:var(--sage-wash); color:var(--green)}
+.header-cta{min-height:46px; padding:.7em 1.2em; font-size:.9375rem}
+.menu-btn{
+  display:none; align-items:center; gap:8px; min-height:46px; min-width:46px; padding:0 14px; border-radius:10px;
+  border:1.5px solid var(--line-strong); background:transparent; color:var(--green); font:600 .9375rem/1 var(--font); cursor:pointer;
+}
+.menu-btn svg{width:20px; height:20px}
+.mobile-menu{border-top:1px solid var(--line); background:var(--cream); max-height:calc(100vh - var(--header-h) - env(safe-area-inset-top,0px)); max-height:calc(100dvh - var(--header-h) - env(safe-area-inset-top,0px)); overflow-y:auto; overscroll-behavior:contain}
+.mobile-menu nav{display:grid; gap:4px; padding-block:16px 24px}
+.mobile-menu .mm-label{font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--sage-ink); padding:12px 12px 4px}
+.mobile-menu a:not(.btn){display:flex; align-items:center; min-height:48px; padding:0 12px; border-radius:8px; text-decoration:none; font-weight:500}
+.mobile-menu a:not(.btn):hover{background:var(--sage-wash)}
+.mobile-menu .btn{margin-top:12px; width:100%}
+
+@media (max-width: 1100px){
+  .nav{display:none}
+  .menu-btn{display:inline-flex}
+}
+.nav > a, .nav-drop > button, .header-cta{white-space:nowrap}
+@media (max-width: 560px){
+  .header-cta{display:none}
+  .wordmark .wm-main{font-size:1rem}
+  :root{--header-h:64px}
+}
+
+/* ========== 1. Hero ========== */
+.hero{background:var(--green); color:var(--cream); padding-block:clamp(3rem, 2rem + 4vw, 6rem) clamp(2.5rem, 1.6rem + 3vw, 4.5rem); overflow:hidden}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); gap:clamp(2rem, 1rem + 4vw, 5rem); align-items:center; position:relative; z-index:1}
+.hero-copy{display:grid; gap:1.5rem; min-width:0}
+.hero h1{font-size:var(--fs-h1); font-weight:700; line-height:1.07; letter-spacing:-.025em; color:var(--white); max-width:17ch}
+.hero .sub{font-size:var(--fs-lead); line-height:1.6; color:rgba(247,243,232,.88); max-width:54ch}
+.hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin-top:.25rem}
+.tagline{display:flex; align-items:center; gap:12px; font-size:var(--fs-small); font-weight:500; color:var(--sage-light); letter-spacing:.01em}
+.tagline::before{content:""; width:28px; height:2px; background:var(--clay-on-dark); border-radius:2px}
+.hero-photo{min-width:0}
+.hero-photo .ph{aspect-ratio:4/5; max-height:600px; border-radius:var(--radius-lg) var(--radius-lg) var(--radius) 120px; --ph-a:#4E6B57; --ph-b:#2B5244}
+.hero-photo .ph{justify-content:flex-end}
+.hero-photo .ph-label{background:rgba(18,58,45,.8)}
+
+/* Returning-visitor greeting (hero) */
+.greet{display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; font-size:var(--fs-small); color:var(--sage-light); line-height:1.5}
+.greet-name{font-weight:600; color:var(--cream)}
+.greet-link{display:inline-flex; align-items:center; gap:6px; min-height:40px; color:var(--cream); font-weight:500; text-decoration:none}
+.greet-link span{border-bottom:1.5px solid rgba(227,154,118,.7); padding-bottom:1px}
+.greet-link:hover span{border-color:var(--clay-on-dark)}
+.greet-link svg{width:16px; height:16px; color:var(--clay-on-dark)}
+.greet-change{min-height:40px; padding:0 4px; background:none; border:0; color:var(--sage-light); font:500 .8125rem/1 var(--font); text-decoration:underline; text-underline-offset:3px; cursor:pointer}
+.greet-change:hover{color:var(--cream)}
+
+/* ========== Where we can help (repurposed card section) ========== */
+.help-band{background:var(--green); color:var(--cream); padding-block:clamp(3rem, 2rem + 3vw, 4.5rem)}
+.quick-label{font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--sage-light); margin-bottom:1.25rem; line-height:1.5}
+.quick-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px}
+.quick-list a{
+  display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:60px; height:100%;
+  padding:clamp(18px, 14px + .8vw, 26px) clamp(16px, 12px + .8vw, 24px); border-radius:12px; text-decoration:none; color:var(--cream);
+  background:rgba(247,243,232,.06); border:1px solid rgba(247,243,232,.14); transition:background-color .18s, border-color .18s;
+}
+.quick-list a:hover{background:rgba(247,243,232,.12); border-color:rgba(247,243,232,.32)}
+.quick-list a > svg{width:18px; height:18px; flex:none; color:var(--clay-on-dark); transition:transform .18s}
+.quick-list a:hover > svg{transform:translateX(3px)}
+.hc-text{display:grid; gap:.35rem; min-width:0}
+.hc-title{font-weight:600; font-size:clamp(1.0625rem, 1rem + .3vw, 1.1875rem); line-height:1.3; color:var(--white)}
+.hc-desc{font-size:var(--fs-small); line-height:1.55; color:rgba(247,243,232,.78); max-width:48ch}
+@media (max-width: 560px){
+  .quick-list{grid-template-columns:1fr; gap:8px}
+}
+
+/* "Your property type" acknowledgement (Who We Help) */
+.yours-note{display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; margin-top:1.5rem; padding:12px 16px; border-radius:12px; background:var(--sage-wash); color:var(--green); font-size:var(--fs-small); font-weight:500}
+.yours-note .text-link{min-height:36px}
+.aud-flag{display:none; align-self:start; justify-self:start; padding:4px 10px; border-radius:999px; background:var(--green); color:var(--cream); font-size:.6875rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase}
+.aud.is-yours{border-color:rgba(24,74,58,.45)}
+.aud.is-yours .aud-flag{display:inline-block}
+
+/* ========== Visitor welcome panel (non-blocking) ========== */
+.welcome{
+  position:fixed; z-index:70; width:min(380px, calc(100vw - 32px));
+  right:max(24px, calc(env(safe-area-inset-right, 0px) + 16px)); bottom:max(24px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+  background:var(--cream); color:var(--charcoal); border:1px solid var(--line); border-radius:20px;
+  box-shadow:0 28px 60px -24px rgba(18,58,45,.55), 0 2px 8px rgba(32,40,36,.08);
+  padding:22px 22px 20px; animation:welcome-in .35s ease-out both;
+}
+.welcome.is-tucked{opacity:0; visibility:hidden; transform:translateY(12px); transition:opacity .2s, transform .2s, visibility 0s .2s}
+.welcome{transition:opacity .2s, transform .2s}
+/* Collapsed welcome: compact branded pill */
+.welcome-pill{
+  position:fixed; z-index:70; display:inline-flex; align-items:center; gap:8px;
+  right:max(24px, calc(env(safe-area-inset-right, 0px) + 16px)); bottom:max(24px, calc(env(safe-area-inset-bottom, 0px) + 16px));
+  min-height:44px; padding:0 16px 0 18px; border-radius:999px; border:1px solid rgba(247,243,232,.22);
+  background:var(--green); color:var(--cream); font:600 .9375rem/1 var(--font); cursor:pointer; white-space:nowrap;
+  box-shadow:0 14px 30px -14px rgba(18,58,45,.6), 0 2px 6px rgba(32,40,36,.12);
+  transition:opacity .2s, transform .2s, background-color .18s; animation:welcome-in .25s ease-out both;
+}
+.welcome-pill.slot-left{right:auto; left:max(24px, calc(env(safe-area-inset-left, 0px) + 16px))}
+.welcome-pill:hover{background:var(--green-deep)}
+.welcome-pill svg{width:16px; height:16px; color:var(--clay-on-dark); flex:none}
+.welcome-pill:focus-visible{outline:3px solid var(--clay); outline-offset:3px}
+.welcome-pill.is-tucked{opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .2s, transform .2s, visibility 0s .2s}
+@media (max-width: 560px){
+  .welcome-pill{right:max(12px, calc(env(safe-area-inset-right, 0px) + 12px)); bottom:calc(env(safe-area-inset-bottom, 0px) + 16px); font-size:.875rem; padding:0 14px 0 16px}
+  .welcome-pill.slot-left{right:auto; left:max(12px, calc(env(safe-area-inset-left, 0px) + 12px))}
+}
+@media (prefers-reduced-motion: reduce){ .welcome, .welcome-pill{animation:none; transition:none} }
+@keyframes welcome-in{from{opacity:.001; transform:translateY(16px)} to{opacity:1; transform:none}}
+.welcome-top{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
+.welcome-kicker{font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--sage-ink)}
+.welcome h2{font-size:1.25rem; font-weight:700; line-height:1.3; color:var(--green); margin-top:4px}
+.welcome-x{flex:none; width:40px; height:40px; margin:-8px -8px 0 0; border-radius:10px; border:0; background:transparent; color:var(--muted); cursor:pointer; display:grid; place-items:center}
+.welcome-x:hover{background:rgba(24,74,58,.07); color:var(--green)}
+.welcome-x svg{width:20px; height:20px}
+.welcome-step{display:grid; gap:14px; margin-top:14px}
+.welcome label{font-size:.875rem; font-weight:600; color:var(--charcoal)}
+.welcome input[type="text"]{
+  width:100%; min-height:48px; padding:0 14px; border-radius:10px; border:1.5px solid var(--line-strong);
+  background:var(--white); color:var(--charcoal); font:400 1rem/1.2 var(--font);
+}
+.welcome input[type="text"]::placeholder,
+input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
+.welcome input[type="text"]:focus-visible{outline:3px solid var(--clay); outline-offset:1px; border-color:var(--green)}
+.field{display:grid; gap:6px}
+.welcome-actions{display:flex; align-items:center; gap:8px 16px; flex-wrap:wrap}
+.welcome .btn{min-height:48px; padding:.7em 1.25em; font-size:.9375rem}
+.skip-btn{min-height:44px; padding:0 4px; background:none; border:0; color:var(--muted); font:500 .9375rem/1 var(--font); text-decoration:underline; text-underline-offset:3px; cursor:pointer}
+.skip-btn:hover{color:var(--green)}
+.choice-grid{display:grid; grid-template-columns:1fr 1fr; gap:8px}
+.choice{
+  min-height:56px; padding:10px 12px; border-radius:12px; border:1.5px solid var(--line-strong); background:var(--white);
+  color:var(--green); font:600 .875rem/1.3 var(--font); text-align:left; cursor:pointer; transition:border-color .15s, background-color .15s;
+}
+.choice:hover{border-color:var(--green); background:var(--sage-wash)}
+.choice[aria-pressed="true"]{border-color:var(--green); background:var(--green); color:var(--cream)}
+.welcome-note{font-size:.8125rem; color:var(--muted); line-height:1.5}
+.welcome-note button{padding:0; min-height:0; background:none; border:0; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:2px; cursor:pointer}
+.welcome-done p{color:var(--muted); font-size:.9375rem}
+@media (max-width: 560px){
+  .welcome{left:max(12px, env(safe-area-inset-left, 0px)); right:max(12px, env(safe-area-inset-right, 0px)); bottom:max(12px, env(safe-area-inset-bottom, 0px)); width:auto; padding:18px 18px 16px; border-radius:18px}
+}
+@media (max-width: 340px){
+  .choice-grid{grid-template-columns:1fr}
+}
+
+@media (max-width: 860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero h1{max-width:18ch}
+  .hero-photo .ph{aspect-ratio:16/10; max-height:none; border-radius:var(--radius-lg) var(--radius-lg) var(--radius) 80px}
+}
+@media (max-width: 560px){
+  .hero-ctas{flex-direction:column; align-items:stretch}
+  .hero-ctas .btn{width:100%}
+  .hero-photo .ph{aspect-ratio:4/3; border-radius:20px 20px 12px 56px}
+}
+
+/* ========== 2. Below the surface ========== */
+.split-head{display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(1.5rem, 1rem + 4vw, 5rem); align-items:start}
+.split-head .head{display:grid; gap:1rem; min-width:0}
+.split-head .prose{min-width:0}
+.profile{
+  margin:clamp(2.5rem, 1.5rem + 3vw, 4rem) 0 0; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:0; background:var(--white); border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden;
+}
+.profile-art{display:block; width:100%; height:auto; background:#EEF0E6}
+@media (max-width: 560px){ .profile-art .d-fine{display:none} }
+.profile-labels{display:grid; grid-template-rows:220fr 150fr 150fr; list-style:none; margin:0; padding:0}
+.profile-labels li{display:flex; flex-direction:column; justify-content:center; gap:.35rem; padding:1rem clamp(1.25rem, .5rem + 2vw, 2.5rem); border-top:1px solid var(--line); min-width:0}
+.profile-labels li:first-child{border-top:0}
+.profile-labels .pl-name{display:flex; align-items:center; gap:10px; font-weight:600; color:var(--green); font-size:1.0625rem; line-height:1.3}
+.profile-labels .pl-name i{width:14px; height:14px; border-radius:4px; flex:none; border:1px solid rgba(32,40,36,.18)}
+.profile-labels .pl-name span{font-weight:500; color:var(--muted)}
+.profile-labels p{color:var(--muted); font-size:var(--fs-small); max-width:44ch}
+.profile-cap{grid-column:1 / -1; font-size:.8125rem; color:var(--muted); padding:12px clamp(1.25rem, .5rem + 2vw, 2.5rem); border-top:1px solid var(--line); background:var(--cream)}
+@media (max-width: 860px){
+  .split-head{grid-template-columns:1fr}
+  .profile{grid-template-columns:1fr}
+  .profile-art .guides{display:none}
+  .profile-labels{grid-template-rows:none}
+  .profile-labels li{padding-block:1.1rem; border-top:1px solid var(--line)}
+}
+
+/* ---------- Decorative botanical / soil accents (background only, ~3-8% strength) ---------- */
+.has-deco{overflow:hidden; position:relative}
+.has-deco > .wrap{position:relative; z-index:1}
+.deco{position:absolute; pointer-events:none; z-index:0; display:block}
+.deco svg{display:block; width:100%; height:auto; overflow:visible}
+/* Symbol parts are styled globally; strength is set per context with custom properties (they inherit into <use>). */
+.lf{fill:currentColor; fill-opacity:var(--lf-o, .075)}
+.vn{fill:none; stroke:currentColor; stroke-opacity:var(--vn-o, .11); stroke-width:1.1; stroke-linecap:round}
+.deco-leaves{color:var(--sage); --lf-o:.075; --vn-o:.11}
+.deco-roots path{fill:none; stroke:#A97C5B; stroke-opacity:.09; stroke-linecap:round}
+.deco-soil{
+  left:0; right:0; bottom:0; height:200px;
+  background-image:
+    radial-gradient(circle, rgba(169,124,91,.13) 0 1.3px, transparent 1.8px),
+    radial-gradient(circle, rgba(142,102,73,.10) 0 1px, transparent 1.5px),
+    radial-gradient(ellipse 3px 2px, rgba(169,124,91,.09) 0 70%, transparent 100%);
+  background-size:23px 19px, 37px 29px, 61px 47px;
+  background-position:0 0, 11px 7px, 30px 21px;
+  -webkit-mask-image:linear-gradient(to top, #000 0%, rgba(0,0,0,.55) 45%, transparent 100%);
+          mask-image:linear-gradient(to top, #000 0%, rgba(0,0,0,.55) 45%, transparent 100%);
+}
+.on-dark .deco-leaves{color:var(--sage-light); --lf-o:.07; --vn-o:.10}
+/* Section 2 placements */
+#below-the-surface .deco-leaves{top:8px; right:-130px; width:clamp(200px, 17vw, 250px)}
+#below-the-surface .deco-roots{left:-40px; bottom:24px; width:clamp(200px, 20vw, 300px)}
+/* What we assess */
+#what-we-assess .deco-leaves{top:44px; right:-70px; width:clamp(200px, 20vw, 300px); transform:rotate(14deg)}
+/* Where we can help (tone-on-tone on deep green) */
+#where-we-can-help .deco-leaves{top:28px; right:-90px; width:clamp(170px, 15vw, 230px); transform:rotate(-12deg)}
+/* Central Valley */
+#central-valley .deco-soil{height:240px}
+@media (max-width: 860px){
+  #what-we-assess .deco-leaves, #below-the-surface .deco-roots{display:none}
+  #below-the-surface .deco-leaves{width:170px; top:6px; right:-96px}
+}
+@media (max-width: 560px){
+  #below-the-surface .deco-leaves{width:130px; top:4px; right:-78px}
+  #where-we-can-help .deco-leaves{width:130px; top:16px; right:-76px}
+  .deco-soil{height:120px}
+  #central-valley .deco-soil{height:140px}
+}
+
+/* ========== 3. Philosophy ========== */
+.philosophy{background:var(--green-deep); color:var(--cream); overflow:hidden}
+.rings{position:absolute; right:-180px; bottom:-220px; width:720px; height:720px; color:var(--sage); opacity:.22; pointer-events:none}
+.philosophy .wrap{position:relative; z-index:1}
+.statement{
+  font-size:clamp(2rem, .9rem + 4.6vw, 5rem); font-weight:700; line-height:1.04; letter-spacing:-.03em;
+  color:var(--cream); margin-top:1.25rem; max-width:17ch;
+}
+.statement em{font-style:normal; color:var(--clay-on-dark)}
+.phil-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem, 1rem + 3vw, 4rem); margin-top:clamp(2rem, 1.4rem + 2vw, 3.25rem)}
+.phil-grid p{color:rgba(247,243,232,.86); font-size:var(--fs-lead); line-height:1.65; min-width:0}
+.principles{list-style:none; margin:clamp(2.5rem, 1.8rem + 2vw, 3.75rem) 0 0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); border-top:1px solid var(--line-dark)}
+.principles li{padding:1.75rem clamp(1rem, .5rem + 1.5vw, 2rem) 0 0; display:grid; gap:.6rem; align-content:start; min-width:0}
+.principles li + li{padding-left:clamp(1rem, .5rem + 1.5vw, 2rem); border-left:1px solid var(--line-dark)}
+.principles h3{font-size:var(--fs-h3); font-weight:600; color:var(--white); line-height:1.3}
+.principles p{color:rgba(247,243,232,.78); font-size:var(--fs-small); line-height:1.65}
+.principles .p-ico{width:36px; height:36px; color:var(--clay-on-dark)}
+.closing-line{margin-top:clamp(2.5rem, 1.8rem + 2vw, 3.5rem); font-size:clamp(1.1875rem, 1rem + .8vw, 1.625rem); font-weight:600; color:var(--sage-light); line-height:1.4; max-width:40ch}
+@media (max-width: 860px){
+  .phil-grid{grid-template-columns:1fr; gap:1.1rem}
+  .principles{grid-template-columns:1fr; border-top:0}
+  .principles li, .principles li + li{padding:1.5rem 0; border-left:0; border-top:1px solid var(--line-dark)}
+  .rings{width:520px; height:520px; right:-220px; bottom:-200px}
+}
+
+/* ========== 4. What we assess ========== */
+.assess-band{background:var(--cream)}
+.sec-head{display:grid; gap:1rem; max-width:720px}
+.sec-head .lead{color:var(--muted)}
+.notes{
+  margin-top:clamp(2rem, 1.4rem + 2vw, 3rem);
+  display:grid; grid-template-columns:repeat(4, minmax(0,1fr));
+  background:var(--white); border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden;
+}
+.note{padding:clamp(1.25rem, 1rem + 1vw, 1.75rem); display:grid; gap:.75rem; align-content:start; border-right:1px solid var(--line); border-bottom:1px solid var(--line); min-width:0}
+.note:nth-child(4n){border-right:0}
+.note:nth-last-child(-n+4){border-bottom:0}
+.note-ico{width:44px; height:44px; border-radius:12px; display:grid; place-items:center; background:var(--sage-wash); color:var(--green)}
+.note-ico svg{width:26px; height:26px}
+.note h3{font-size:var(--fs-h3); font-weight:600; color:var(--green); line-height:1.3}
+.note p{font-size:var(--fs-small); color:var(--muted); line-height:1.6}
+.note-aside{background:var(--cream-deep); display:flex; align-items:flex-end}
+.note-aside p{font-size:1rem; font-weight:500; color:var(--green); line-height:1.5}
+.note-aside p::before{content:""; display:block; width:28px; height:2px; background:var(--clay); margin-bottom:.9rem; border-radius:2px}
+@media (max-width: 1024px){
+  .notes{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .note{border-right:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .note:nth-child(2n){border-right:0}
+  .note:nth-last-child(-n+2){border-bottom:0}
+}
+@media (max-width: 560px){
+  .notes{grid-template-columns:1fr}
+  .note, .note:nth-child(2n), .note:nth-last-child(-n+2){border-right:0; border-bottom:1px solid var(--line)}
+  .note:last-child{border-bottom:0}
+  .note{grid-template-columns:44px minmax(0,1fr); column-gap:14px; row-gap:.35rem}
+  .note-ico{grid-row:span 2}
+}
+
+/* ========== 5. Assess -> Treat -> Maintain ========== */
+.process-band{background:var(--sage-wash)}
+.process-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem, 1rem + 3vw, 4rem); align-items:end}
+.process-head .head{display:grid; gap:1rem; min-width:0}
+.process-title{font-size:clamp(2.25rem, 1.2rem + 4vw, 4.5rem); font-weight:700; line-height:1.02; letter-spacing:-.03em; color:var(--green)}
+.process-title span{display:inline-block}
+.process-title .dot{color:var(--clay)}
+.process-head .lead{color:var(--muted); min-width:0; max-width:46ch}
+.steps{--gap:clamp(1.5rem, 1rem + 2vw, 3rem); list-style:none; margin:clamp(2.5rem, 1.8rem + 2.5vw, 4rem) 0 0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:var(--gap)}
+.step{display:grid; grid-template-rows:auto 1fr; gap:1rem; min-width:0; position:relative}
+.node-row{display:flex; align-items:center}
+.node{width:60px; height:60px; border-radius:50%; background:var(--clay-ink); color:var(--white); display:grid; place-items:center; flex:none; box-shadow:0 0 0 6px var(--sage-wash), 0 0 0 7px rgba(180,86,47,.25)}
+.node svg{width:28px; height:28px}
+.connector{flex:1; height:2px; margin:0 calc(-1 * var(--gap) + 10px) 0 18px; background:repeating-linear-gradient(90deg, var(--sage-ink) 0 8px, transparent 8px 14px); position:relative}
+.connector::after{content:""; position:absolute; right:-2px; top:50%; width:10px; height:10px; border-top:2px solid var(--sage-ink); border-right:2px solid var(--sage-ink); transform:translateY(-50%) rotate(45deg)}
+.step-card{background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:clamp(1.25rem, 1rem + 1vw, 1.75rem); display:grid; gap:.6rem; height:100%}
+.step-kicker{font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--clay-ink)}
+.step h3{font-size:var(--fs-h3); font-weight:600; color:var(--green); line-height:1.3}
+.step p{font-size:var(--fs-small); color:var(--muted); line-height:1.65}
+.addon{
+  margin-top:clamp(1.5rem, 1rem + 1.5vw, 2.25rem); display:grid; grid-template-columns:auto minmax(0,1fr); gap:1.25rem; align-items:start;
+  border:1.5px dashed rgba(86,110,76,.55); border-radius:var(--radius); padding:clamp(1.25rem, 1rem + 1vw, 1.75rem); background:rgba(255,255,255,.45);
+}
+.addon-tag{display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border-radius:999px; background:var(--green); color:var(--cream); font-size:.75rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; white-space:nowrap}
+.addon-tag svg{width:14px; height:14px}
+.addon h3{font-size:var(--fs-h3); font-weight:600; color:var(--green); line-height:1.3; margin-bottom:.35rem}
+.addon p{font-size:var(--fs-small); color:var(--muted)}
+.process-foot{margin-top:clamp(1.75rem, 1.2rem + 1.5vw, 2.5rem); display:flex; flex-wrap:wrap; gap:1rem 2rem; align-items:center; justify-content:space-between}
+.price-note{font-size:.875rem; color:var(--muted); max-width:62ch}
+@media (max-width: 860px){
+  .process-head{grid-template-columns:1fr; align-items:start}
+  .steps{grid-template-columns:1fr; gap:0}
+  .step{grid-template-columns:60px minmax(0,1fr); grid-template-rows:none; column-gap:18px; padding-bottom:1.5rem}
+  .step:last-child{padding-bottom:0}
+  .node-row{align-self:start}
+  .connector{display:none}
+  .step:not(:last-child)::before{
+    content:""; position:absolute; left:29px; top:72px; bottom:8px; width:2px;
+    background:repeating-linear-gradient(180deg, var(--sage-ink) 0 8px, transparent 8px 14px);
+  }
+  .addon{grid-template-columns:1fr; gap:.85rem}
+  .addon-tag{justify-self:start}
+}
+@media (max-width: 400px){
+  .step{grid-template-columns:48px minmax(0,1fr); column-gap:14px}
+  .node{width:48px; height:48px}
+  .node svg{width:22px; height:22px}
+  .step:not(:last-child)::before{left:23px; top:60px}
+}
+
+/* ========== 6. Who we help ========== */
+.who-band{background:var(--cream)}
+.who-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem, 1rem + 3vw, 4rem); align-items:end}
+.who-head .head{display:grid; gap:1rem; min-width:0}
+.who-head .lead{color:var(--muted); min-width:0}
+.aud-grid{margin-top:clamp(2rem, 1.4rem + 2vw, 3rem); display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:clamp(1rem, .6rem + 1.2vw, 1.75rem)}
+.aud{position:relative; display:grid; grid-template-rows:auto 1fr; background:var(--white); border:1px solid var(--line); border-radius:var(--radius-lg); overflow:hidden; transition:border-color .2s, box-shadow .2s, transform .2s}
+.aud:hover{border-color:rgba(24,74,58,.35); box-shadow:0 22px 44px -28px rgba(32,40,36,.45)}
+.aud:focus-within{border-color:var(--green)}
+.aud .ph{aspect-ratio:16/8; border-radius:0}
+.aud-res .ph{--ph-a:#A9B89D; --ph-b:#7E9873}
+.aud-orc .ph{--ph-a:#C7A27E; --ph-b:#A97C5B}
+.aud-com .ph{--ph-a:#5E7E6A; --ph-b:#365E4D}
+.aud-mun .ph{--ph-a:#8B948C; --ph-b:#5E6A62}
+.aud-body{padding:clamp(1.25rem, 1rem + 1vw, 2rem); display:grid; gap:.75rem; align-content:start}
+.aud-name{display:flex; align-items:center; gap:10px; font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--sage-ink); line-height:1.3}
+.aud-name svg{width:20px; height:20px; color:var(--clay-ink); flex:none}
+.aud h3{font-size:clamp(1.25rem, 1.05rem + .7vw, 1.625rem); font-weight:600; color:var(--green); line-height:1.25; letter-spacing:-.01em}
+.aud p{font-size:var(--fs-small); color:var(--muted); max-width:52ch}
+.aud .text-link{margin-top:.25rem}
+.aud .text-link::after{content:""; position:absolute; inset:0; border-radius:var(--radius-lg)}
+@media (max-width: 860px){
+  .who-head{grid-template-columns:1fr; align-items:start}
+}
+@media (max-width: 640px){
+  .aud-grid{grid-template-columns:1fr}
+  .aud .ph{aspect-ratio:16/9}
+}
+
+/* ========== 7. Central Valley ========== */
+.place-band{background:var(--cream-deep)}
+.place-photo{position:relative}
+.place-photo .ph{aspect-ratio:21/8; --ph-a:#C9B79A; --ph-b:#93A285; border-radius:var(--radius-lg)}
+.horizon{position:absolute; left:0; right:0; bottom:-1px; width:100%; height:auto; color:var(--cream-deep); display:block; pointer-events:none}
+.place-grid{margin-top:clamp(2rem, 1.4rem + 2vw, 3.25rem); display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(1.5rem, 1rem + 4vw, 5rem); align-items:start}
+.place-grid .head{display:grid; gap:1rem; min-width:0}
+.place-grid .prose{min-width:0}
+.service-area{display:flex; align-items:flex-start; gap:12px; margin-top:.75rem; padding-top:1.25rem; border-top:1px solid var(--line); font-weight:600; color:var(--green)}
+.service-area svg{width:22px; height:22px; color:var(--clay-ink); flex:none; margin-top:2px}
+@media (max-width: 860px){
+  .place-grid{grid-template-columns:1fr}
+  .place-photo .ph{aspect-ratio:16/9}
+}
+@media (max-width: 560px){
+  .place-photo .ph{aspect-ratio:4/3; border-radius:20px}
+}
+
+/* ========== 8. Assessment ========== */
+.visit-band{background:var(--white)}
+.visit-grid{display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); grid-template-areas:"head steps" "cta steps"; grid-template-rows:auto 1fr; gap:0 clamp(2rem, 1rem + 5vw, 6rem); align-items:start}
+.visit-head{grid-area:head; display:grid; gap:1rem; min-width:0}
+.visit-head .lead{color:var(--muted)}
+.visit-cta{grid-area:cta; margin-top:2rem}
+.visit-steps{grid-area:steps; list-style:none; margin:0; padding:0; counter-reset:v; min-width:0}
+.visit-steps li{counter-increment:v; display:grid; grid-template-columns:56px minmax(0,1fr); gap:20px; padding:1.5rem 0; border-top:1px solid var(--line)}
+.visit-steps li:first-child{border-top:0; padding-top:.25rem}
+.visit-steps li::before{
+  content:counter(v); width:48px; height:48px; border-radius:50%; display:grid; place-items:center;
+  border:2px solid var(--green); color:var(--green); font-weight:700; font-size:1.125rem; font-variant-numeric:tabular-nums;
+}
+.visit-steps h3{font-size:var(--fs-h3); font-weight:600; color:var(--green); line-height:1.3; margin:.55rem 0 .35rem}
+.visit-steps p{color:var(--muted); font-size:var(--fs-small)}
+@media (max-width: 860px){
+  .visit-grid{grid-template-columns:1fr; grid-template-areas:"head" "steps" "cta"}
+  .visit-steps{margin-top:2rem}
+  .visit-cta{margin-top:1.5rem}
+}
+@media (max-width: 560px){
+  .visit-cta .btn{width:100%}
+  .visit-steps li{grid-template-columns:44px minmax(0,1fr); gap:14px}
+  .visit-steps li::before{width:40px; height:40px; font-size:1rem}
+  .visit-steps h3{margin-top:.4rem}
+}
+
+/* ========== 10. FAQ ========== */
+.faq-band{background:var(--cream)}
+.faq-grid{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(2rem, 1rem + 5vw, 6rem); align-items:start}
+.faq-grid .head{display:grid; gap:1rem; min-width:0}
+.faq-list{border-top:1px solid var(--line-strong); min-width:0}
+.faq-item{border-bottom:1px solid var(--line-strong)}
+.faq-item summary{
+  list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:16px;
+  min-height:64px; padding:1rem 0; font-weight:600; font-size:clamp(1rem, .95rem + .25vw, 1.125rem); line-height:1.4; color:var(--green);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:hover{color:var(--charcoal)}
+.faq-item summary:focus-visible{outline-offset:2px}
+.pm{position:relative; width:32px; height:32px; flex:none; border-radius:50%; border:1.5px solid var(--line-strong); transition:background-color .18s, border-color .18s}
+.pm::before,.pm::after{content:""; position:absolute; left:50%; top:50%; width:12px; height:2px; background:var(--green); border-radius:2px; transform:translate(-50%,-50%); transition:transform .2s}
+.pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.faq-item[open] .pm{background:var(--green); border-color:var(--green)}
+.faq-item[open] .pm::before,.faq-item[open] .pm::after{background:var(--cream)}
+.faq-item[open] .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
+.faq-answer{padding:0 48px 1.4rem 0; color:var(--muted); max-width:66ch}
+@media (max-width: 860px){
+  .faq-grid{grid-template-columns:1fr; gap:1.75rem}
+  .faq-answer{padding-right:0}
+}
+
+/* ========== 11. Final CTA ========== */
+.final{background:var(--green); color:var(--cream); overflow:hidden}
+.final-roots{position:absolute; left:0; right:0; bottom:0; width:100%; height:100%; color:var(--sage); opacity:.16; pointer-events:none}
+.final-grid{position:relative; z-index:1; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(2rem, 1rem + 4vw, 5rem); align-items:center}
+.final-copy{display:grid; gap:1.25rem; min-width:0}
+.final-copy .h2{font-size:clamp(2rem, 1.2rem + 3vw, 3.5rem); line-height:1.08; letter-spacing:-.025em}
+.final-copy p:not(.eyebrow){color:rgba(247,243,232,.86); font-size:var(--fs-lead); max-width:52ch}
+.ghl-slot{min-width:0; min-height:420px; display:grid}
+.form-ph{
+  border:1.5px dashed rgba(247,243,232,.45); border-radius:var(--radius-lg); padding:clamp(1.5rem, 1rem + 1.5vw, 2.25rem);
+  background:rgba(18,58,45,.55); display:grid; grid-template-rows:auto 1fr; gap:1.25rem; min-width:0;
+}
+.form-ph-body{display:grid; place-content:center; justify-items:center; gap:.75rem; text-align:center; padding-block:1.5rem; border-radius:16px; background:rgba(247,243,232,.04); border:1px solid rgba(247,243,232,.10)}
+.form-ph-icon{width:52px; height:52px; color:var(--sage-light)}
+.form-ph-title{font-weight:600; font-size:1.125rem; color:var(--cream); line-height:1.4; max-width:26ch}
+.form-ph-text{font-size:.875rem; color:rgba(247,243,232,.72); line-height:1.6; max-width:36ch}
+.form-ph-label{display:inline-flex; align-items:center; gap:8px; justify-self:start; padding:7px 11px; border-radius:7px; background:rgba(247,243,232,.12); color:var(--cream); font-size:.6875rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; line-height:1.35}
+.form-ph-label svg{width:14px; height:14px; flex:none}
+@media (max-width: 560px){ .ghl-slot{min-height:340px} }
+@media (max-width: 860px){
+  .final-grid{grid-template-columns:1fr}
+}
+
+/* ========== 12. Footer ========== */
+.site-footer{background:var(--charcoal); color:rgba(247,243,232,.82); padding-block:clamp(3rem, 2rem + 3vw, 4.5rem) 2rem}
+.foot-grid{display:grid; grid-template-columns:minmax(0,1.3fr) repeat(3, minmax(0,1fr)); gap:clamp(1.5rem, 1rem + 2vw, 3rem)}
+.foot-brand{display:grid; gap:.9rem; align-content:start; min-width:0}
+.foot-brand .wordmark{color:var(--cream)}
+.foot-brand .wordmark .wm-top{color:var(--sage-light)}
+.foot-brand .ft-tag{font-weight:600; color:var(--sage-light); font-size:var(--fs-small)}
+.foot-brand p{font-size:var(--fs-small); max-width:36ch}
+.foot-col{min-width:0}
+.foot-col h2{font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--cream); margin-bottom:.75rem}
+.foot-col ul{list-style:none; margin:0; padding:0; display:grid; gap:2px}
+.foot-col a{display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-size:var(--fs-small); color:rgba(247,243,232,.78)}
+.foot-col a:hover{color:var(--cream); text-decoration:underline; text-underline-offset:3px}
+.foot-bottom{margin-top:clamp(2rem, 1.5rem + 2vw, 3rem); padding-top:1.5rem; border-top:1px solid rgba(247,243,232,.14); display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; font-size:.875rem}
+.foot-ph{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:7px; border:1px dashed rgba(247,243,232,.35); color:rgba(247,243,232,.75); font-size:.75rem; font-weight:500; line-height:1.4}
+.foot-area{display:inline-flex; align-items:center; gap:8px}
+.foot-area svg{width:16px; height:16px; color:var(--clay-on-dark); flex:none}
+@media (max-width: 1024px){
+  .foot-grid{grid-template-columns:repeat(3, minmax(0,1fr))}
+  .foot-brand{grid-column:1 / -1}
+}
+@media (max-width: 640px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-col.services{grid-column:1 / -1}
+}
+@media (max-width: 400px){
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Decorative symbol sprite (aria-hidden) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="deco-leaf" viewBox="0 0 100 160"><path class="lf" d="M50 2 C 82 30 94 78 74 120 C 64 140 56 150 50 158 C 44 150 36 140 26 120 C 6 78 18 30 50 2 Z"/><path class="vn" d="M50 10 C 50 60 50 110 50 156 M50 42 Q 40 32 29 28 M50 42 Q 60 32 71 28 M50 66 Q 38 56 23 52 M50 66 Q 62 56 77 52 M50 92 Q 38 84 24 82 M50 92 Q 62 84 76 82 M50 116 Q 42 110 33 110 M50 116 Q 58 110 67 110"/></symbol>
+    <symbol id="deco-sprig" viewBox="0 0 360 360">
+      <path class="vn" d="M330 20 C 270 80 220 150 190 230 C 170 284 150 320 120 350"/>
+      <use href="#deco-leaf" x="210" y="20" width="80" height="128" transform="rotate(38 250 84)"/>
+      <use href="#deco-leaf" x="150" y="90" width="92" height="147" transform="rotate(-34 196 163)"/>
+      <use href="#deco-leaf" x="230" y="130" width="70" height="112" transform="rotate(64 265 186)"/>
+      <use href="#deco-leaf" x="100" y="200" width="62" height="99" transform="rotate(-58 131 249)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top" aria-label="Central Valley Plant Health Care, home">
+      <span class="wm-top">Central Valley</span>
+      <span class="wm-main">Plant Health Care</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-drop">
+        <button type="button" id="who-toggle" aria-expanded="false" aria-controls="who-panel">Who We Help
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="drop-panel" id="who-panel" hidden>
+          <a href="#audience-homeowners">Homeowners &amp; Ranchettes</a>
+          <a href="#audience-orchards">Orchards &amp; Small Growers</a>
+          <a href="#audience-commercial">Commercial / HOA Landscapes</a>
+          <a href="#audience-municipal">Municipal / Campus Landscapes</a>
+        </div>
+      </div>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#assessment">The Assessment</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="#request-assessment">Request an Assessment</a>
+    <button class="menu-btn" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="mb-open" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span>Menu</span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="wrap" aria-label="Mobile">
+      <p class="mm-label">Who We Help</p>
+      <a href="#audience-homeowners">Homeowners &amp; Ranchettes</a>
+      <a href="#audience-orchards">Orchards &amp; Small Growers</a>
+      <a href="#audience-commercial">Commercial / HOA Landscapes</a>
+      <a href="#audience-municipal">Municipal / Campus Landscapes</a>
+      <p class="mm-label">Learn</p>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#assessment">The Assessment</a>
+      <a href="#questions">Questions</a>
+      <a class="btn btn-primary" href="#request-assessment">Request an Assessment</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== 1. HERO ===================== -->
+<section class="hero on-dark" id="top" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="greet" id="visitor-greeting" hidden></p>
+        <p class="eyebrow">Plant &amp; soil health care for Fresno, Clovis and the Central Valley</p>
+        <h1 id="hero-title">Understand the conditions before you decide what comes next.</h1>
+        <p class="sub">Central Valley Plant Health Care looks at the plant, soil, root zone, irrigation and surrounding site conditions that may be contributing to the stress you see above ground. When treatment or ongoing care makes sense, recommendations follow what we observe.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#request-assessment">Request an Assessment</a>
+          <a class="btn btn-ghost" href="#how-it-works">See How Plant Health Care Works</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="ph" role="img" aria-label="Photo placeholder: mature Central Valley tree">
+          <svg class="ph-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44V27"/><path d="M24 34l-6-5M24 31l6-5"/><path d="M14 27c-5 0-8-4-7-8 1-3 4-5 7-4 0-5 4-9 10-9s10 4 10 9c3-1 6 1 7 4 1 4-2 8-7 8z"/><path d="M14 44h20"/></svg>
+          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Mature Central Valley tree</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2. THE PROBLEM BELOW THE SURFACE ===================== -->
+<section class="band has-deco" id="below-the-surface" aria-labelledby="below-title">
+  <span class="deco deco-leaves"><svg viewBox="0 0 360 360" aria-hidden="true" focusable="false"><use href="#deco-sprig"/></svg></span>
+  <span class="deco deco-roots"><svg viewBox="0 0 300 220" aria-hidden="true" focusable="false"><path d="M300 10 C 240 30 200 60 170 100 C 140 140 100 160 40 172" stroke-width="2.2"/><path d="M170 100 C 150 130 140 160 146 210" stroke-width="1.4"/><path d="M220 46 C 210 70 214 92 230 112" stroke-width="1.2"/><path d="M100 150 C 80 130 60 124 30 128" stroke-width="1.1"/><path d="M146 160 C 120 176 100 192 92 216" stroke-width="1"/><path d="M60 168 C 44 160 26 160 8 168" stroke-width=".9"/></svg></span>
+  <span class="deco deco-soil"></span>
+  <div class="wrap">
+    <div class="split-head">
+      <div class="head">
+        <p class="eyebrow">What you see is only part of the story</p>
+        <h2 class="h2" id="below-title">Stress shows up in the leaves. The conditions behind it may start in the soil.</h2>
+      </div>
+      <div class="prose">
+        <p class="lead">A thinning canopy, changes in leaf color, slow growth and dieback are usually the first things people notice. Those signs tell you a plant is under stress. They don't tell you why.</p>
+        <p class="muted">Roots do their work in the soil around them. When that soil is compacted, drains poorly, moves water unevenly or has little biological activity, roots can have a harder time taking up the water and nutrients a plant needs. Over time, conditions like these may contribute to the decline you see above ground.</p>
+        <p class="muted">That's why we don't diagnose from symptoms alone. The same visible sign can be associated with many different causes, and the right next step depends on what is happening at your site.</p>
+      </div>
+    </div>
+
+    <figure class="profile" aria-labelledby="profile-cap">
+      <svg class="profile-art" viewBox="0 0 480 520" role="img" aria-label="Conceptual illustration of a tree in cross-section: the canopy above ground, the root zone just below the surface, and the deeper soil beneath it.">
+        <defs>
+          <pattern id="soilDots" width="22" height="18" patternUnits="userSpaceOnUse">
+            <ellipse cx="4" cy="5" rx="2.4" ry="1.7" fill="#A97C5B" opacity=".55"/>
+            <ellipse cx="15" cy="12" rx="1.6" ry="1.2" fill="#A97C5B" opacity=".45"/>
+            <circle cx="11" cy="3" r="1" fill="#8E6649" opacity=".5"/>
+          </pattern>
+          <filter id="soilGrain" x="0" y="0" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+            <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.31  0 0 0 0 0.21  0 0 0 2.2 -1.15"/>
+          </filter>
+          <clipPath id="belowGround"><rect x="0" y="222" width="480" height="298"/></clipPath>
+          <pattern id="rootDots" width="30" height="24" patternUnits="userSpaceOnUse">
+            <circle cx="6" cy="7" r="1.4" fill="#A97C5B" opacity=".4"/>
+            <circle cx="21" cy="17" r="1.1" fill="#A97C5B" opacity=".35"/>
+          </pattern>
+        </defs>
+        <!-- above ground -->
+        <rect x="0" y="0" width="480" height="220" fill="#EEF0E6"/>
+        <g class="d-sky" aria-hidden="true" style="color:#7E9873; --lf-o:.16; --vn-o:.22">
+          <use href="#deco-leaf" x="14" y="56" width="40" height="64" transform="rotate(-28 34 88)" opacity=".9"/>
+          <use href="#deco-leaf" x="46" y="128" width="30" height="48" transform="rotate(22 61 152)" opacity=".8"/>
+          <use href="#deco-leaf" x="420" y="140" width="32" height="51" transform="rotate(30 436 165)" opacity=".8"/>
+          <use class="d-fine" href="#deco-leaf" x="404" y="18" width="26" height="42" transform="rotate(-40 417 39)" opacity=".7"/>
+          <g fill="none" stroke="#202824" stroke-opacity=".16" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M34 26 q5 -5 10 0 q5 -5 10 0"/>
+            <path class="d-fine" d="M60 38 q3.5 -3.5 7 0 q3.5 -3.5 7 0" stroke-opacity=".12"/>
+          </g>
+        </g>
+        <!-- root zone -->
+        <rect x="0" y="220" width="480" height="160" fill="#EAD8C6"/>
+        <rect x="0" y="220" width="480" height="160" fill="url(#rootDots)"/>
+        <g aria-hidden="true">
+          <g fill="none" stroke="#8E6649" stroke-opacity=".16" stroke-linecap="round">
+            <path d="M0 246 C 22 250 40 258 56 274 C 66 284 70 298 68 316" stroke-width="1"/>
+            <path d="M40 260 C 32 276 30 292 36 306" stroke-width=".8"/>
+            <path class="d-fine" d="M0 300 C 18 304 30 314 34 330" stroke-width=".7"/>
+            <path d="M480 318 C 458 320 440 330 430 346 C 424 356 424 366 428 376" stroke-width="1"/>
+            <path class="d-fine" d="M452 326 C 450 340 456 352 466 360" stroke-width=".7"/>
+          </g>
+          <g fill="#A97C5B" fill-opacity=".26">
+            <ellipse cx="96" cy="300" rx="5" ry="3.4" transform="rotate(-12 96 300)"/>
+            <ellipse cx="404" cy="236" rx="4" ry="2.8"/>
+            <ellipse cx="330" cy="292" rx="3.4" ry="2.4" transform="rotate(20 330 292)"/>
+            <ellipse class="d-fine" cx="150" cy="242" rx="3" ry="2"/>
+          </g>
+        </g>
+        <!-- soil -->
+        <path d="M0 372 C 60 362 120 382 180 371 S 300 361 360 374 S 450 381 480 368 L480 520 L0 520 Z" fill="#D9B89C"/>
+        <path d="M0 372 C 60 362 120 382 180 371 S 300 361 360 374 S 450 381 480 368 L480 520 L0 520 Z" fill="url(#soilDots)"/>
+        <path d="M0 452 C 80 444 150 460 240 450 S 400 444 480 456" fill="none" stroke="#B98E6E" stroke-width="1.5" opacity=".7"/>
+        <g aria-hidden="true">
+          <rect x="0" y="222" width="480" height="298" filter="url(#soilGrain)" clip-path="url(#belowGround)" opacity=".22"/>
+          <g fill="#9A6E50" fill-opacity=".28">
+            <ellipse cx="128" cy="414" rx="7" ry="4.5" transform="rotate(-8 128 414)"/>
+            <ellipse cx="342" cy="420" rx="5.5" ry="3.6" transform="rotate(14 342 420)"/>
+            <ellipse cx="410" cy="492" rx="8" ry="5" transform="rotate(-4 410 492)"/>
+            <ellipse cx="300" cy="476" rx="4" ry="2.8"/>
+            <ellipse class="d-fine" cx="190" cy="496" rx="5" ry="3.2" transform="rotate(10 190 496)"/>
+            <ellipse class="d-fine" cx="40" cy="430" rx="4.4" ry="3"/>
+          </g>
+          <!-- small earthworm, tucked low and to the left -->
+          <g fill="none" stroke-linecap="round">
+            <path d="M58 492 C 64 484 72 484 78 490 S 92 497 98 489" stroke="#B9796A" stroke-opacity=".55" stroke-width="3.2"/>
+            <path d="M70 486.5 l.6 3.2 M76 488.2 l.4 3.2" stroke="#8E5A4E" stroke-opacity=".35" stroke-width=".8"/>
+          </g>
+        </g>
+        <!-- ground surface -->
+        <path d="M0 220 H480" stroke="#7A5C45" stroke-width="2.5"/>
+        <path d="M0 226 H480" stroke="#7A5C45" stroke-width="1" stroke-dasharray="3 7" opacity=".6"/>
+        <!-- trunk -->
+        <path d="M231 222 C 233 190 234 160 236 128 L 244 128 C 246 160 247 190 249 222 Z" fill="#2F4A3D"/>
+        <path d="M238 150 C 222 138 210 132 196 128" stroke="#2F4A3D" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M242 142 C 258 130 272 124 290 120" stroke="#2F4A3D" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <!-- canopy -->
+        <g>
+          <ellipse cx="170" cy="112" rx="66" ry="48" fill="#7E9873"/>
+          <ellipse cx="312" cy="108" rx="70" ry="50" fill="#7E9873"/>
+          <ellipse cx="240" cy="80" rx="96" ry="58" fill="#8BA380"/>
+          <ellipse cx="236" cy="124" rx="104" ry="40" fill="#748D69"/>
+          <ellipse cx="205" cy="70" rx="44" ry="28" fill="#9AB08F" opacity=".7"/>
+          <ellipse cx="290" cy="78" rx="38" ry="24" fill="#9AB08F" opacity=".55"/>
+        </g>
+        <!-- roots -->
+        <g fill="none" stroke="#184A3A" stroke-linecap="round">
+          <path d="M240 222 C 238 262 225 290 200 320 C 185 338 170 350 150 360" stroke-width="4.5"/>
+          <path d="M240 222 C 244 262 262 292 290 318 C 308 334 330 344 352 352" stroke-width="4.5"/>
+          <path d="M240 224 C 240 270 242 320 238 372 C 236 394 240 412 236 436" stroke-width="4"/>
+          <path d="M232 226 C 205 240 170 248 120 252" stroke-width="3.5"/>
+          <path d="M248 226 C 278 240 320 246 370 248" stroke-width="3.5"/>
+          <path d="M200 320 C 196 340 192 356 194 380" stroke-width="2"/>
+          <path d="M290 318 C 296 338 300 352 298 374" stroke-width="2"/>
+          <path d="M170 248 C 160 262 150 276 136 292" stroke-width="2"/>
+          <path d="M320 246 C 332 262 342 278 356 292" stroke-width="2"/>
+          <path d="M150 360 C 136 366 120 368 104 366" stroke-width="1.6"/>
+          <path d="M352 352 C 366 360 380 362 396 360" stroke-width="1.6"/>
+          <path d="M120 252 C 104 256 92 262 80 272" stroke-width="1.6"/>
+          <path d="M370 248 C 386 252 398 258 410 268" stroke-width="1.6"/>
+          <path d="M238 372 C 228 386 222 398 220 412" stroke-width="1.4"/>
+          <path d="M238 380 C 250 392 256 404 258 420" stroke-width="1.4"/>
+        </g>
+        <!-- guides to the labels (desktop only) -->
+        <g class="guides" stroke="#4F5A53" stroke-width="1.2" stroke-dasharray="2 5" fill="#4F5A53">
+          <line x1="380" y1="110" x2="474" y2="110"/><circle cx="474" cy="110" r="3" stroke="none"/>
+          <line x1="410" y1="300" x2="474" y2="300"/><circle cx="474" cy="300" r="3" stroke="none"/>
+          <line x1="410" y1="446" x2="474" y2="446"/><circle cx="474" cy="446" r="3" stroke="none"/>
+        </g>
+      </svg>
+      <ul class="profile-labels">
+        <li>
+          <p class="pl-name"><i style="background:#8BA380"></i>Above ground <span>· what you see</span></p>
+          <p>Canopy condition, leaf color, growth and vigor.</p>
+        </li>
+        <li>
+          <p class="pl-name"><i style="background:#EAD8C6"></i>The root zone <span>· where roots work</span></p>
+          <p>The soil around the roots, where water and nutrients are taken up.</p>
+        </li>
+        <li>
+          <p class="pl-name"><i style="background:#D9B89C"></i>The soil <span>· what surrounds them</span></p>
+          <p>Soil structure, compaction, water movement and biological activity.</p>
+        </li>
+      </ul>
+      <figcaption class="profile-cap" id="profile-cap">Conceptual illustration. Not to scale and not measured data.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== 3. PRESERVE BEFORE YOU REPLACE ===================== -->
+<section class="band philosophy on-dark" id="philosophy" aria-labelledby="phil-title">
+  <svg class="rings" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+    <ellipse cx="200" cy="200" rx="190" ry="182"/><ellipse cx="203" cy="198" rx="162" ry="152"/>
+    <ellipse cx="198" cy="203" rx="134" ry="128"/><ellipse cx="204" cy="200" rx="108" ry="100"/>
+    <ellipse cx="200" cy="204" rx="82" ry="78"/><ellipse cx="202" cy="200" rx="58" ry="54"/>
+    <ellipse cx="200" cy="202" rx="34" ry="32"/><ellipse cx="201" cy="201" rx="12" ry="11"/>
+  </svg>
+  <div class="wrap">
+    <p class="eyebrow">Our philosophy</p>
+    <h2 class="statement" id="phil-title">Understand the conditions <em>first.</em> Then decide what makes sense.</h2>
+    <div class="phil-grid">
+      <p>Visible decline does not show you what is causing it. When a valued tree or planting starts to struggle, removal and replacement are often the first options on the table. Sometimes they are the right ones. But replacing a plant without understanding the site can leave the same underlying conditions in place for whatever is planted next.</p>
+      <p>So we start by investigating the plant, soil, root zone and site conditions. Recommendations follow what we observe. Treatment is not automatically one of them, and removal or replacement may still be the appropriate call.</p>
+    </div>
+    <ul class="principles">
+      <li>
+        <svg class="p-ico" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="15" r="9"/><path d="M22 22l8 8"/><path d="M10 17c2-1 4 1 6 0s3-3 4-2"/></svg>
+        <h3>What we observed</h3>
+        <p>You'll hear what we saw at the plant, in the soil and across the site, in plain language.</p>
+      </li>
+      <li>
+        <svg class="p-ico" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="5" width="22" height="27" rx="3"/><path d="M12 12h12M12 18h12M12 24h7"/></svg>
+        <h3>What we recommend, and why</h3>
+        <p>If treatment makes sense, we explain what we're proposing and the conditions it is intended to improve.</p>
+      </li>
+      <li>
+        <svg class="p-ico" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M29 18a11 11 0 1 1-3.2-7.8"/><path d="M29 6v6h-6"/><path d="M18 12v6l4 3"/></svg>
+        <h3>What we'll watch next</h3>
+        <p>Plant health changes over time, so we tell you what we'll keep an eye on at follow-up.</p>
+      </li>
+    </ul>
+    <p class="closing-line">Removal stays on the table. It just isn't the first assumption.</p>
+  </div>
+</section>
+
+<!-- ===================== 4. WHAT WE ASSESS ===================== -->
+<section class="band assess-band has-deco" id="what-we-assess" aria-labelledby="assess-title">
+  <span class="deco deco-leaves"><svg viewBox="0 0 360 360" aria-hidden="true" focusable="false"><use href="#deco-sprig"/></svg></span>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we look at</p>
+      <h2 class="h2" id="assess-title">The conditions we investigate</h2>
+      <p class="lead">Every property is different, so an assessment looks at the plant in the context of its site. Depending on what we find, that can include:</p>
+    </div>
+    <div class="notes">
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 25v-8"/><path d="M8 17c-3 0-5-2.5-4.3-5 .5-1.7 2.2-2.8 4-2.4C8 6.5 10.6 4 14 4s6 2.5 6.3 5.6c1.8-.4 3.5.7 4 2.4.7 2.5-1.3 5-4.3 5z"/><path d="M11 11.5l1.5 1.5M17 10l-1 2"/></svg></div>
+        <h3>Visible plant stress</h3>
+        <p>Canopy condition, leaf color, vigor and other signs that a tree or plant is struggling.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v7M10.5 7L14 10.5 17.5 7"/><path d="M4 15h20M4 19h20M4 23h20"/></svg></div>
+        <h3>Compacted soil</h3>
+        <p>Dense soil can limit root growth and the way water and air move through the root zone.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="14" height="4" rx="2"/><rect x="9" y="12" width="15" height="4" rx="2"/><rect x="5" y="18" width="13" height="4" rx="2"/></svg></div>
+        <h3>Heavy clay</h3>
+        <p>Where it is present, clay soil can drain slowly and is prone to compaction. Soil texture varies from property to property.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5C8 7.5 6 10.3 6 12.8a5 5 0 0 0 10 0c0-2.5-2-5.3-5-9.3z"/><path d="M4 21c2.2-1.6 4.4-1.6 6.6 0s4.4 1.6 6.6 0 4.4-1.6 6.6 0"/><path d="M21 8v7M18.5 12.5L21 15l2.5-2.5"/></svg></div>
+        <h3>Water movement and irrigation</h3>
+        <p>How water soaks in, where it goes and how well irrigation is reaching the roots.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h22"/><path d="M14 7v8c0 3-2 5-5 7M14 12c1.5 2 4 3.5 7 4M14 15c0 3 1 5.5 2.5 8M9 22l-2 2.5M21 16l2.5 1"/></svg></div>
+        <h3>Root-zone conditions</h3>
+        <p>The soil environment around the roots and how well it supports them.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 24V11"/><path d="M12 15c-3.5 0-5.5-2.5-5.5-5.5 3.5 0 5.5 2.5 5.5 5.5zM12 12.5c0-3.5 2.2-6 5.5-6 0 3.5-2.2 6-5.5 6z"/><path d="M20 24V12"/><path d="M12 19h8"/><path d="M5 24h18"/></svg></div>
+        <h3>Establishment conditions</h3>
+        <p>For newly planted trees and orchard blocks, the soil conditions young roots are growing into.</p>
+      </div>
+      <div class="note">
+        <div class="note-ico"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="21" height="18" rx="2.5"/><path d="M3.5 15h7v8M16 5v6h8.5"/><circle cx="18" cy="17.5" r="2"/></svg></div>
+        <h3>Site conditions</h3>
+        <p>The surroundings and other environmental factors that may affect the root zone.</p>
+      </div>
+      <div class="note note-aside">
+        <p>Not every factor applies to every property, and no single symptom points to one cause.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHERE WE CAN HELP (repurposed from the former audience quick links) ===================== -->
+<section class="help-band on-dark has-deco" id="where-we-can-help" aria-labelledby="help-title">
+  <span class="deco deco-leaves"><svg viewBox="0 0 360 360" aria-hidden="true" focusable="false"><use href="#deco-sprig"/></svg></span>
+  <div class="wrap">
+    <h2 class="quick-label" id="help-title">Where we can help</h2>
+    <ul class="quick-list" aria-labelledby="help-title">
+      <li><a href="#assessment"><span class="hc-text"><span class="hc-title">Struggling Mature Trees</span><span class="hc-desc">Decline, thinning canopies, discoloration, reduced vigor, or trees that simply do not look healthy.</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#what-we-assess"><span class="hc-text"><span class="hc-title">Soil &amp; Root-Zone Problems</span><span class="hc-desc">Compaction, heavy clay, uneven water movement, and conditions that can make it harder for roots to function.</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#assessment"><span class="hc-text"><span class="hc-title">Landscape &amp; Orchard Health</span><span class="hc-desc">Recurring plant stress across homes, orchards, commercial properties, campuses, and larger landscapes.</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="#establishment"><span class="hc-text"><span class="hc-title">New Trees &amp; Orchard Establishment</span><span class="hc-desc">Support for the root-zone conditions new trees and orchard plantings are growing into.</span></span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== 5. ASSESS -> TREAT -> MAINTAIN ===================== -->
+<section class="band process-band" id="how-it-works" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="process-head">
+      <div class="head">
+        <p class="eyebrow">How plant health care works</p>
+        <h2 class="process-title" id="process-title"><span>Assess<span class="dot">.</span></span> <span>Treat<span class="dot">.</span></span> <span>Maintain<span class="dot">.</span></span></h2>
+      </div>
+      <p class="lead">Plant health care is a process, not a single visit. Each step builds on what we learned in the one before it.</p>
+    </div>
+
+    <ol class="steps" aria-label="Assess, then Treat, then Maintain">
+      <li class="step">
+        <div class="node-row">
+          <span class="node"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M17.5 17.5l6 6"/></svg></span>
+          <span class="connector" aria-hidden="true"></span>
+        </div>
+        <div class="step-card">
+          <p class="step-kicker">Step 1 · Assess</p>
+          <h3>Tree &amp; Soil Health Assessment</h3>
+          <p>We inspect the plant, visible stress, site conditions, irrigation context and the soil and root zone to identify likely contributing conditions. The assessment sets a baseline for any treatment and follow-up.</p>
+        </div>
+      </li>
+      <li class="step anchor" id="step-treat">
+        <div class="node-row">
+          <span class="node"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h22"/><path d="M14 3v15M10 14l4 4 4-4"/><path d="M8 23h.01M14 24h.01M20 23h.01"/></svg></span>
+          <span class="connector" aria-hidden="true"></span>
+        </div>
+        <div class="step-card">
+          <p class="step-kicker">Step 2 · Treat</p>
+          <h3>Deep-Root Biological Soil Treatment</h3>
+          <p>When treatment is recommended, we apply a targeted biological treatment to the root zone. It is designed to improve the environment roots grow in and to support healthier soil and root-zone function.</p>
+        </div>
+      </li>
+      <li class="step anchor" id="step-maintain">
+        <div class="node-row">
+          <span class="node"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 14a9 9 0 1 1-2.6-6.4"/><path d="M23 4v5h-5"/><path d="M14 9v5l3 2"/></svg></span>
+        </div>
+        <div class="step-card">
+          <p class="step-kicker">Step 3 · Maintain</p>
+          <h3>Seasonal Tree &amp; Soil Health Program</h3>
+          <p>Soil and plants change through the year. When ongoing care makes sense, a seasonal program brings recurring observation, treatment and follow-up, with records of what we saw and did over time.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="addon anchor" id="establishment">
+      <span class="addon-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add-on</span>
+      <div>
+        <h3>New Tree &amp; Orchard Establishment</h3>
+        <p>Planting new trees or an orchard block? We can help prepare and care for the root zone around new plantings, with biological soil support during establishment.</p>
+      </div>
+    </div>
+
+    <div class="process-foot">
+      <p class="price-note">Recommendations and pricing depend on property size, plant-health conditions, treatment scope, and the level of ongoing care needed.</p>
+      <a class="text-link" href="#assessment"><span>Learn About the Assessment</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 6. WHO WE HELP ===================== -->
+<section class="band who-band" id="who-we-help" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="who-head">
+      <div class="head">
+        <p class="eyebrow">Who we work with</p>
+        <h2 class="h2" id="who-title">Find the care that fits your property</h2>
+      </div>
+      <p class="lead">The approach starts the same way everywhere: understand the conditions first. What that looks like depends on what you're responsible for.</p>
+    </div>
+    <p class="yours-note" id="yours-note" hidden></p>
+
+    <div class="aud-grid">
+      <!-- Route to Page 02 (destination not yet built) -->
+      <article class="aud aud-res anchor" id="audience-homeowners">
+        <div class="ph" role="img" aria-label="Photo placeholder: residential mature trees">
+          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Residential mature trees</span>
+        </div>
+        <div class="aud-body">
+          <span class="aud-flag">Your property type</span>
+          <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Homeowners &amp; Ranchettes</p>
+          <h3>Protect the trees and gardens you've spent years growing.</h3>
+          <p>For homes and hobby properties, often 1 to 5 acres, with mature trees, gardens and ornamental plantings worth keeping. Find out what's affecting them before you replace them.</p>
+          <a class="text-link" href="#audience-homeowners" data-future-page="Page 02 — Homeowners &amp; Ranchettes"><span>Explore Home &amp; Ranchette Care</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <!-- Route to Page 03 (destination not yet built) -->
+      <article class="aud aud-orc anchor" id="audience-orchards">
+        <div class="ph" role="img" aria-label="Photo placeholder: orchard rows">
+          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Orchard rows</span>
+        </div>
+        <div class="aud-body">
+          <span class="aud-flag">Your property type</span>
+          <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="8" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 11v9M18 11v9M2 20h20"/><path d="M12 14v6"/><circle cx="12" cy="12" r="2"/></svg>Orchards &amp; Small Growers</p>
+          <h3>Manage your soil as a living system.</h3>
+          <p>For orchard operators and smaller growers. We look at root-zone health, soil structure, water movement and the establishment of young trees, in the field and over the seasons.</p>
+          <a class="text-link" href="#audience-orchards" data-future-page="Page 03 — Orchards &amp; Small Growers"><span>Explore Orchard &amp; Grower Care</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <!-- Route to Page 04 (destination not yet built) -->
+      <article class="aud aud-com anchor" id="audience-commercial">
+        <div class="ph" role="img" aria-label="Photo placeholder: commercial or HOA landscape">
+          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Commercial / HOA landscape</span>
+        </div>
+        <div class="aud-body">
+          <span class="aud-flag">Your property type</span>
+          <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg>Commercial / HOA Landscapes</p>
+          <h3>When the same areas keep struggling, look underneath.</h3>
+          <p>For property, HOA and landscape managers. Plant-health care that works alongside your routine landscape maintenance to investigate recurring stress and help preserve valuable trees and plantings.</p>
+          <a class="text-link" href="#audience-commercial" data-future-page="Page 04 — Commercial / HOA Landscapes"><span>Explore Commercial &amp; HOA Care</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <!-- Route to Page 05 (destination not yet built) -->
+      <article class="aud aud-mun anchor" id="audience-municipal">
+        <div class="ph" role="img" aria-label="Photo placeholder: campus or public landscape">
+          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Campus / public landscape</span>
+        </div>
+        <div class="aud-body">
+          <span class="aud-flag">Your property type</span>
+          <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg>Municipal / Campus Landscapes</p>
+          <h3>Organized care for larger collections of trees.</h3>
+          <p>For schools, campuses, cities and institutions. Systematic assessment and recurring care across larger properties, with a clear record of the plant-health work being done.</p>
+          <a class="text-link" href="#audience-municipal" data-future-page="Page 05 — Municipal / Campus Landscapes"><span>Explore Campus &amp; Municipal Care</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 7. CENTRAL VALLEY CONDITIONS ===================== -->
+<section class="band place-band has-deco" id="central-valley" aria-labelledby="place-title">
+  <span class="deco deco-soil"></span>
+  <div class="wrap">
+    <div class="place-photo">
+      <div class="ph" role="img" aria-label="Photo placeholder: Central Valley landscape">
+        <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Central Valley landscape</span>
+      </div>
+    </div>
+    <div class="place-grid">
+      <div class="head">
+        <p class="eyebrow">Local conditions</p>
+        <h2 class="h2" id="place-title">Central Valley conditions shape what happens underground.</h2>
+      </div>
+      <div class="prose">
+        <p class="lead">Central Valley growing conditions vary from property to property. Soil texture, compaction, drainage, irrigation patterns, heat and site use can all influence the root zone. That is why we assess each property on its own conditions rather than assuming the same cause everywhere.</p>
+        <p class="service-area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Serving Fresno, Clovis and the Central Valley.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 8. HOW AN ASSESSMENT WORKS ===================== -->
+<section class="band visit-band" id="assessment" aria-labelledby="visit-title">
+  <div class="wrap visit-grid">
+    <div class="visit-head">
+      <p class="eyebrow">Your first step</p>
+      <h2 class="h2" id="visit-title">What to expect from an assessment</h2>
+      <p class="lead">An assessment is a careful first look at your property and what's growing on it. Here's how it goes.</p>
+    </div>
+    <ol class="visit-steps">
+      <li><div><h3>Tell us about the property</h3><p>Share what you're seeing, what you're responsible for and anything that has changed recently.</p></div></li>
+      <li><div><h3>We look at the site</h3><p>We look at the plants, visible stress, site conditions, irrigation context and the soil and root zone.</p></div></li>
+      <li><div><h3>We walk you through what we found</h3><p>You'll hear the likely contributing conditions in plain language, and whether treatment looks worthwhile.</p></div></li>
+      <li><div><h3>You decide what comes next</h3><p>If treatment or seasonal care makes sense, we outline a recommendation based on what we found and the scope of care involved.</p></div></li>
+    </ol>
+    <div class="visit-cta">
+      <a class="btn btn-primary" href="#request-assessment">Request an Assessment</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF SECTION HIDDEN — AWAITING APPROVED CASE STUDY (Section 9 intentionally not rendered) -->
+
+<!-- ===================== 10. COMMON QUESTIONS ===================== -->
+<section class="band faq-band" id="questions" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="head">
+      <p class="eyebrow">Good questions to ask</p>
+      <h2 class="h2" id="faq-title">Common questions about plant and soil health care</h2>
+      <a class="text-link" href="#assessment"><span>Learn About the Assessment</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>If a tree looks unhealthy, does it need to come out?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">Not necessarily. Visible stress tells you a plant is struggling, not why, and not whether rehabilitation is realistic. An assessment helps you make that call with more information. Sometimes removal is still the right decision.</p></details>
+      <details class="faq-item"><summary>Can you tell what's wrong just from the leaves?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">No single symptom points to one cause. The same leaf color or thinning canopy can be associated with soil, water, root-zone or other site conditions. That's why we look at the whole site.</p></details>
+      <details class="faq-item"><summary>Is an assessment a lab test or disease diagnosis?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">No. Our assessment is a review of the plant, the site and the root zone that identifies likely contributing conditions. It is not a laboratory, pathology or pest diagnosis.</p></details>
+      <details class="faq-item"><summary>What is a biological soil treatment?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">It's a root-zone treatment intended to improve the soil environment roots grow in and support healthier soil function. Before any treatment, we explain what we're recommending for your site and why.</p></details>
+      <details class="faq-item"><summary>Will treatment save my tree?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">We can't promise that. Treatment is designed to support healthier root-zone conditions, and how a plant responds depends on its condition and its site. That's why we keep observing and following up over time.</p></details>
+      <details class="faq-item"><summary>Is this the same as my landscaper or tree service?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">No. We focus on plant and soil health: assessment, root-zone treatment and ongoing care. Our work complements routine landscape maintenance such as mowing, pruning and irrigation upkeep rather than replacing it.</p></details>
+      <details class="faq-item"><summary>How much does it cost?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">Recommendations and pricing depend on property size, plant-health conditions, treatment scope, and the level of ongoing care needed.</p></details>
+      <details class="faq-item"><summary>Where do you work?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="faq-answer">Fresno, Clovis and the Central Valley.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11. FINAL CTA ===================== -->
+<section class="band final on-dark" id="request-assessment" aria-labelledby="final-title">
+  <svg class="final-roots" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true">
+    <path d="M1180 0 C 1176 90 1150 160 1100 230 C 1060 290 1010 330 940 370" stroke-width="3"/>
+    <path d="M1180 0 C 1188 96 1220 170 1280 236 C 1320 280 1380 312 1440 330" stroke-width="3"/>
+    <path d="M1180 0 C 1180 120 1184 240 1176 360 C 1172 420 1180 470 1172 520" stroke-width="2.5"/>
+    <path d="M1100 230 C 1090 270 1080 300 1084 350" stroke-width="1.6"/>
+    <path d="M1280 236 C 1292 276 1300 306 1296 350" stroke-width="1.6"/>
+    <path d="M940 370 C 900 384 860 388 820 384" stroke-width="1.4"/>
+    <path d="M1176 360 C 1156 390 1146 416 1142 450" stroke-width="1.2"/>
+    <path d="M1176 360 C 1200 388 1212 412 1216 446" stroke-width="1.2"/>
+    <path d="M1150 70 C 1100 90 1040 100 960 104" stroke-width="2"/>
+    <path d="M960 104 C 930 116 904 132 880 156" stroke-width="1.2"/>
+  </svg>
+  <div class="wrap final-grid">
+    <div class="final-copy">
+      <p class="eyebrow">Start with an assessment</p>
+      <h2 class="h2" id="final-title">Find out what's happening below the surface.</h2>
+      <p>Before you replace a tree, a planting or an orchard block, get a clearer picture of the conditions it's growing in. We'll look, explain what we find and help you decide what comes next.</p>
+    </div>
+    <div class="ghl-slot" id="ghl-assessment-form" data-ghl-slot="assessment-form">
+      <!-- GHL ASSESSMENT FORM — INSERT PRODUCTION FORM HERE -->
+      <!-- When the production form is inserted: remove the .form-ph placeholder below,
+           keep this wrapper (it reserves height so the page does not jump), and, if the form
+           renders in this document, call CVPHCVisitor.prefill(formElement, fieldMap) to prefill
+           visible, editable First name / Property type fields. See the shared visitor-profile notes. -->
+      <div class="form-ph" role="note" aria-label="Form placeholder: assessment request">
+        <span class="form-ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Form placeholder — Assessment request</span>
+        <div class="form-ph-body">
+          <svg class="form-ph-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="7" width="26" height="34" rx="3.5"/><path d="M18 7v-1.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2V7"/><path d="M17 17h14M17 23h14M17 29h8"/><path d="M33 35c0-4 2.4-6.6 6-7-0.2 3.8-2.6 6.4-6 7z"/></svg>
+          <p class="form-ph-title">The assessment request form will live here.</p>
+          <p class="form-ph-text">Reserved for the production GoHighLevel form. Fields, consent language and submission are not connected yet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== 12. FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="#top" aria-label="Central Valley Plant Health Care, back to top">
+          <span class="wm-top">Central Valley</span>
+          <span class="wm-main">Plant Health Care</span>
+        </a>
+        <p>Plant and soil health care for trees, landscapes and orchards in Fresno, Clovis and the Central Valley.</p>
+      </div>
+      <div class="foot-col">
+        <h2>Who We Help</h2>
+        <ul>
+          <li><a href="#audience-homeowners">Homeowners &amp; Ranchettes</a></li>
+          <li><a href="#audience-orchards">Orchards &amp; Small Growers</a></li>
+          <li><a href="#audience-commercial">Commercial / HOA Landscapes</a></li>
+          <li><a href="#audience-municipal">Municipal / Campus Landscapes</a></li>
+        </ul>
+      </div>
+      <div class="foot-col services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="#how-it-works">Tree &amp; Soil Health Assessment</a></li>
+          <li><a href="#how-it-works">Deep-Root Biological Soil Treatment</a></li>
+          <li><a href="#how-it-works">Seasonal Tree &amp; Soil Health Program</a></li>
+          <li><a href="#how-it-works">New Tree &amp; Orchard Establishment</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#request-assessment">Request an Assessment</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="foot-area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Fresno, Clovis and the Central Valley</span>
+      <span class="foot-ph">Placeholder: phone, email and contact details pending</span>
+      <span class="foot-ph">Placeholder: privacy and legal links pending</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== VISITOR WELCOME (optional, non-blocking) ===================== -->
+<aside class="welcome" id="welcome" role="dialog" aria-modal="false" aria-labelledby="welcome-title" hidden>
+  <div class="welcome-top">
+    <div>
+      <p class="welcome-kicker" id="welcome-kicker">Welcome</p>
+      <h2 id="welcome-title">Welcome. What should we call you?</h2>
+    </div>
+    <button type="button" class="welcome-x" id="welcome-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <form class="welcome-step" id="welcome-step-name" novalidate>
+    <div class="field">
+      <label for="visitor-first-name">First name</label>
+      <input type="text" id="visitor-first-name" name="firstName" autocomplete="given-name" maxlength="40" spellcheck="false" placeholder="e.g. Brian">
+    </div>
+    <div class="welcome-actions">
+      <button type="submit" class="btn btn-primary">Continue</button>
+      <button type="button" class="skip-btn" id="welcome-skip-name">Skip</button>
+    </div>
+    <p class="welcome-note">Saved only in this browser.</p>
+  </form>
+
+  <div class="welcome-step" id="welcome-step-type" hidden>
+    <div class="choice-grid" role="group" aria-labelledby="welcome-title">
+      <button type="button" class="choice" data-type="home-ranchette" aria-pressed="false">Home / Ranchette</button>
+      <button type="button" class="choice" data-type="orchard-grower" aria-pressed="false">Orchard / Grower</button>
+      <button type="button" class="choice" data-type="commercial-hoa" aria-pressed="false">Commercial / HOA</button>
+      <button type="button" class="choice" data-type="campus-public" aria-pressed="false">Campus / Public Landscape</button>
+    </div>
+    <div class="welcome-actions">
+      <button type="button" class="skip-btn" id="welcome-skip-type">Skip for now</button>
+    </div>
+    <p class="welcome-note">Saved only in this browser. <button type="button" id="welcome-forget" hidden>Clear my details</button></p>
+  </div>
+
+  <div class="welcome-step welcome-done" id="welcome-step-done" hidden>
+    <p id="welcome-done-text"></p>
+    <div class="welcome-actions">
+      <a class="text-link" id="welcome-done-route" href="#who-we-help" hidden><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button type="button" class="skip-btn" id="welcome-done-close">Close</button>
+    </div>
+  </div>
+</aside>
+<button type="button" class="welcome-pill" id="welcome-pill" aria-label="Open visitor personalization" aria-controls="welcome" aria-expanded="false" hidden>Personalize your visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+
+<!-- ===================== SHARED SITE CODE: VISITOR PROFILE =====================
+     Reusable on every page. Stores only: firstName, propertyType, welcomeCompleted,
+     and welcomeDismissedUntil (a timestamp; set by Skip / Skip for now / Close / Escape
+     so the invitation rests for 7 days instead of disappearing permanently).
+     Local to this browser. Nothing is sent anywhere; no CRM/GHL contact is created here.
+     Future newsletter form (not built yet) — fields: First Name, Email, Property Type, Email marketing consent.
+     Call CVPHCVisitor.prefill(formElement) to fill visible, editable inputs named
+     "firstName" and "propertyType" from the saved profile. Every First name field keeps
+     its visible "First name" label and uses the placeholder "e.g. Brian" (muted style);
+     prefill() adds that placeholder when a form's field has none.
+     GHL integration phase (not built): 1) insert the production form in #ghl-assessment-form,
+     2) add the External Tracking script at the top-of-page placeholder, 3) map CRM fields,
+     4) test prefill — prefill(form, fieldMap) only works when the form is in this document;
+        an iframe embed cannot be filled from the page and needs the vendor's own prefill option,
+        reviewed for privacy before use, 5) submit a real test lead, 6) confirm the GHL workflow. The first CRM conversion
+     should happen only when a real form collects an email or phone.
+-->
+<script id="cvphc-visitor-profile">
+(function(){
+  var KEY = 'cvphc.visitorProfile';
+  var FIRST_NAME_PLACEHOLDER = 'e.g. Brian';
+  var TYPES = {
+    'home-ranchette':  { option:'Home / Ranchette', caring:'a home or ranchette', route:'Home & Ranchette Care', anchor:'#audience-homeowners' },
+    'orchard-grower':  { option:'Orchard / Grower', caring:'an orchard', route:'Orchard & Grower Care', anchor:'#audience-orchards' },
+    'commercial-hoa':  { option:'Commercial / HOA', caring:'a commercial or HOA property', route:'Commercial & HOA Care', anchor:'#audience-commercial' },
+    'campus-public':   { option:'Campus / Public Landscape', caring:'a campus or public landscape', route:'Campus & Municipal Care', anchor:'#audience-municipal' }
+  };
+  function clean(p){
+    p = p || {};
+    var name = typeof p.firstName === 'string' ? p.firstName.replace(/\s+/g,' ').trim().slice(0,40) : '';
+    var type = TYPES.hasOwnProperty(p.propertyType) ? p.propertyType : null;
+    var until = (typeof p.welcomeDismissedUntil === 'number' && isFinite(p.welcomeDismissedUntil)) ? p.welcomeDismissedUntil : null;
+    return { firstName: name || null, propertyType: type, welcomeCompleted: p.welcomeCompleted === true, welcomeDismissedUntil: until };
+  }
+  function get(){
+    try { var raw = window.localStorage.getItem(KEY); return clean(raw ? JSON.parse(raw) : null); }
+    catch(e){ return clean(null); }
+  }
+  function set(patch){
+    var next = clean(Object.assign({}, get(), patch || {}));
+    try { window.localStorage.setItem(KEY, JSON.stringify(next)); } catch(e){}
+    try { document.dispatchEvent(new CustomEvent('cvphc:visitor', { detail: next })); } catch(e){}
+    return next;
+  }
+  var DISMISS_DAYS = 7;
+  function dismiss(){ return set({ welcomeDismissedUntil: Date.now() + DISMISS_DAYS * 864e5 }); }
+  function isDismissed(){ var u = get().welcomeDismissedUntil; return !!u && u > Date.now(); }
+  function shouldInvite(){ return !get().welcomeCompleted && !isDismissed(); }
+  function clear(){
+    try { window.localStorage.removeItem(KEY); } catch(e){}
+    try { document.dispatchEvent(new CustomEvent('cvphc:visitor', { detail: clean(null) })); } catch(e){}
+  }
+  // map (optional): { firstName:'<field name>', propertyType:'<field name>', propertyTypeValues:{ 'orchard-grower':'<form value>', ... } }
+  // Use it when the production form names fields differently (e.g. a GHL "first_name" field).
+  function prefill(form, map){
+    if (!form) return;
+    map = map || {};
+    var p = get();
+    var n = form.querySelector('[name="' + (map.firstName || 'firstName') + '"]');
+    var t = form.querySelector('[name="' + (map.propertyType || 'propertyType') + '"]');
+    if (n && !n.getAttribute('placeholder')) n.setAttribute('placeholder', FIRST_NAME_PLACEHOLDER);
+    if (n && !n.value && p.firstName) n.value = p.firstName;
+    if (t && !t.value && p.propertyType){
+      var v = (map.propertyTypeValues && map.propertyTypeValues[p.propertyType]) || p.propertyType;
+      t.value = v;
+      try { t.dispatchEvent(new Event('input', { bubbles:true })); t.dispatchEvent(new Event('change', { bubbles:true })); } catch(e){}
+    }
+    if (n && n.value){ try { n.dispatchEvent(new Event('input', { bubbles:true })); } catch(e){} }
+  }
+  window.CVPHCVisitor = { get:get, set:set, clear:clear, prefill:prefill, firstNamePlaceholder:FIRST_NAME_PLACEHOLDER, dismiss:dismiss, isDismissed:isDismissed, shouldInvite:shouldInvite, types:TYPES, storageKey:KEY };
+})();
+</script>
+
+<script>
+(function(){
+  // Desktop "Who We Help" dropdown
+  var whoBtn = document.getElementById('who-toggle');
+  var whoPanel = document.getElementById('who-panel');
+  function setWho(open){ whoBtn.setAttribute('aria-expanded', String(open)); whoPanel.hidden = !open; }
+  whoBtn.addEventListener('click', function(e){ e.stopPropagation(); setWho(whoPanel.hidden); });
+  whoPanel.addEventListener('click', function(e){ if (e.target.closest('a')) setWho(false); });
+  document.addEventListener('click', function(e){ if (!e.target.closest('.nav-drop')) setWho(false); });
+
+  // Mobile menu
+  var menuBtn = document.getElementById('menu-toggle');
+  var menu = document.getElementById('mobile-menu');
+  var menuIcon = menuBtn.querySelector('path');
+  function setMenu(open){
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menu.hidden = !open;
+    menuIcon.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16');
+    menuBtn.querySelector('span').textContent = open ? 'Close' : 'Menu';
+    updateTuck();
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(menu.hidden); });
+  menu.addEventListener('click', function(e){ if (e.target.closest('a')) setMenu(false); });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape'){
+      if (!whoPanel.hidden){ setWho(false); whoBtn.focus(); }
+      if (!menu.hidden){ setMenu(false); menuBtn.focus(); }
+    }
+  });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 1100 && !menu.hidden) setMenu(false); });
+
+  // ---------- Visitor personalization ----------
+  var V = window.CVPHCVisitor;
+  var ARROW_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  var panel = document.getElementById('welcome');
+  var stepName = document.getElementById('welcome-step-name');
+  var stepType = document.getElementById('welcome-step-type');
+  var stepDone = document.getElementById('welcome-step-done');
+  var titleEl = document.getElementById('welcome-title');
+  var kickerEl = document.getElementById('welcome-kicker');
+  var nameInput = document.getElementById('visitor-first-name');
+  var greet = document.getElementById('visitor-greeting');
+  var note = document.getElementById('yours-note');
+  var forgetBtn = document.getElementById('welcome-forget');
+  var startProfile = V.get();
+  var returning = !!(startProfile.firstName || startProfile.propertyType);
+  var lastFocus = null;
+
+  function show(step){
+    [stepName, stepType, stepDone].forEach(function(el){ el.hidden = (el !== step); });
+    var p = V.get();
+    kickerEl.hidden = (step === stepName);
+    if (step === stepName){ titleEl.textContent = 'Welcome. What should we call you?'; }
+    if (step === stepType){
+      kickerEl.textContent = p.firstName ? 'Hi, ' + p.firstName : 'Welcome';
+      titleEl.textContent = 'What are you caring for?';
+      stepType.querySelectorAll('.choice').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.type === p.propertyType)); });
+      forgetBtn.hidden = !(p.firstName || p.propertyType);
+    }
+    if (step === stepDone){
+      kickerEl.textContent = 'All set';
+      titleEl.textContent = p.firstName ? 'Thanks, ' + p.firstName + '.' : 'Thanks.';
+      var t = p.propertyType && V.types[p.propertyType];
+      document.getElementById('welcome-done-text').textContent = t ? "You're caring for " + t.caring + '.' : 'You can keep exploring the site.';
+      var r = document.getElementById('welcome-done-route');
+      r.hidden = !t;
+      if (t){ r.href = t.anchor; r.querySelector('span').textContent = 'Explore ' + t.route; }
+    }
+  }
+  var pill = document.getElementById('welcome-pill');
+  var heroEl = document.querySelector('.hero');
+  var collapsed = false, expandedAtY = null;
+  function openPanel(step, takeFocus){
+    collapsed = false; expandedAtY = null; pill.hidden = true; pill.setAttribute('aria-expanded', 'false');
+    panel.hidden = false; show(step); updateTuck();
+    if (takeFocus){
+      lastFocus = document.activeElement;
+      var f = step.querySelector('input, .choice[aria-pressed="true"], .choice, a:not([hidden]), button');
+      if (f) f.focus({ preventScroll:true });
+    }
+  }
+  function isShown(el){ if (!el || !document.contains(el)) return false; var r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && getComputedStyle(el).visibility !== 'hidden'; }
+  function closePanel(){
+    var hadFocus = panel.contains(document.activeElement);
+    panel.hidden = true; collapsed = false; expandedAtY = null; pill.hidden = true; pill.setAttribute('aria-expanded', 'false');
+    if (hadFocus){
+      // Return focus to where the visitor came from; if that control is gone (e.g. the pill), use the main content.
+      var target = (lastFocus && lastFocus !== pill && isShown(lastFocus)) ? lastFocus : document.getElementById('main');
+      if (target === document.getElementById('main') && !target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      try { target.focus({ preventScroll:true }); } catch(e){}
+    }
+    lastFocus = null;
+  }
+  // ---- Collapse to a compact pill once the visitor scrolls past the hero (incomplete, not dismissed) ----
+  function inviteActive(){ return V.shouldInvite() && !sessionDismissed; }
+  function heroOut(){ return !!heroEl && heroEl.getBoundingClientRect().bottom <= 0; }
+  function currentStep(){ return [stepName, stepType, stepDone].filter(function(el){ return !el.hidden; })[0] || stepName; }
+  function collapsePanel(){
+    // Automatic: never moves focus. Step and typed values stay in place for later.
+    panel.hidden = true; collapsed = true; expandedAtY = null;
+    pill.hidden = false; pill.classList.add('is-tucked'); pill.setAttribute('aria-expanded', 'false'); updateTuck();
+  }
+  function expandFromPill(){
+    collapsed = false; lastFocus = pill;
+    pill.hidden = true; pill.setAttribute('aria-expanded', 'true');
+    panel.hidden = false; panel.classList.remove('is-tucked');
+    expandedAtY = window.scrollY;
+    var step = currentStep();
+    var f = step.querySelector('input, .choice[aria-pressed="true"], .choice, a:not([hidden]), button');
+    if (f) f.focus({ preventScroll:true });
+  }
+  function maybeCollapse(){
+    if (panel.hidden || !inviteActive() || !stepDone.hidden) return;
+    if (panel.contains(document.activeElement)) return;
+    if (!heroOut()) return;
+    if (expandedAtY !== null && Math.abs(window.scrollY - expandedAtY) < 480) return;
+    collapsePanel();
+  }
+  pill.addEventListener('click', expandFromPill);
+  var sessionDismissed = false;
+  function dismissPanel(){
+    // Temporary: rests the invitation for 7 days. Never marks the profile complete.
+    if (!V.get().welcomeCompleted) V.dismiss();
+    sessionDismissed = true; render(); closePanel();
+  }
+  function finish(){ V.set({ welcomeCompleted:true, welcomeDismissedUntil:null }); render(); show(stepDone); var c=document.getElementById('welcome-done-close'); if (panel.contains(document.activeElement)) c.focus(); }
+
+  stepName.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = nameInput.value.replace(/\s+/g,' ').trim();
+    if (v) V.set({ firstName: v });
+    show(stepType); var f = stepType.querySelector('.choice'); if (f) f.focus({ preventScroll:true });
+  });
+  document.getElementById('welcome-skip-name').addEventListener('click', function(){
+    // Skipping the name only moves on to the property-type question.
+    show(stepType); var f = stepType.querySelector('.choice'); if (f) f.focus({ preventScroll:true });
+  });
+  stepType.addEventListener('click', function(e){
+    var b = e.target.closest('.choice'); if (!b) return;
+    V.set({ propertyType: b.dataset.type }); finish();
+  });
+  document.getElementById('welcome-skip-type').addEventListener('click', dismissPanel);
+  document.getElementById('welcome-close').addEventListener('click', function(){ if (stepDone.hidden) dismissPanel(); else closePanel(); });
+  document.getElementById('welcome-done-close').addEventListener('click', closePanel);
+  document.getElementById('welcome-done-route').addEventListener('click', function(){ panel.hidden = true; });
+  forgetBtn.addEventListener('click', function(){
+    // Removes every stored CVPHC visitor value; nothing is sent anywhere.
+    V.clear(); returning = false; sessionDismissed = true; nameInput.value = ''; render(); closePanel();
+  });
+  panel.addEventListener('keydown', function(e){ if (e.key === 'Escape'){ e.stopPropagation(); if (stepDone.hidden) dismissPanel(); else closePanel(); } });
+
+  function render(){
+    var p = V.get();
+    var t = p.propertyType && V.types[p.propertyType];
+    // Hero greeting: subtle, only when something is saved
+    greet.textContent = '';
+    if (p.firstName || t){
+      if (p.firstName){
+        var g = document.createElement('span');
+        g.appendChild(document.createTextNode(returning ? 'Welcome back, ' : 'Welcome, '));
+        var nm = document.createElement('span'); nm.className = 'greet-name'; nm.textContent = p.firstName; g.appendChild(nm);
+        g.appendChild(document.createTextNode('.'));
+        greet.appendChild(g);
+      }
+      if (t){
+        var a = document.createElement('a'); a.className = 'greet-link'; a.href = t.anchor;
+        a.innerHTML = '<span></span>' + ARROW_SVG; a.querySelector('span').textContent = 'Continue exploring ' + t.route;
+        greet.appendChild(a);
+      }
+      var ch = document.createElement('button'); ch.type = 'button'; ch.className = 'greet-change'; ch.textContent = 'Change';
+      ch.setAttribute('aria-label', 'Change your saved details');
+      ch.addEventListener('click', function(){ nameInput.value = V.get().firstName || ''; openPanel(stepName, true); });
+      greet.appendChild(ch);
+      greet.hidden = false;
+    } else { greet.hidden = true; }
+    // Who We Help: acknowledge the saved property type
+    document.querySelectorAll('.aud').forEach(function(card){ card.classList.toggle('is-yours', !!t && ('#' + card.id) === (t && t.anchor)); });
+    note.textContent = '';
+    if (t){
+      note.appendChild(document.createTextNode("You're caring for " + t.caring + '.'));
+      var l = document.createElement('a'); l.className = 'text-link'; l.href = t.anchor;
+      l.innerHTML = '<span></span>' + ARROW_SVG; l.querySelector('span').textContent = 'Explore ' + t.route;
+      note.appendChild(l); note.hidden = false;
+    } else { note.hidden = true; }
+  }
+  render();
+  if (V.shouldInvite()){
+    if (startProfile.firstName) nameInput.value = startProfile.firstName;
+    setTimeout(function(){
+      if (sessionDismissed || !V.shouldInvite() || !panel.hidden || collapsed) return;
+      show(stepName);
+      if (heroOut()) collapsePanel(); else openPanel(stepName, false);
+    }, 1200);
+  }
+
+  // Keep the welcome card from covering key controls: it tucks away (not dismissed) while the
+  // mobile menu is open or while it would sit on top of an assessment CTA or the form area.
+  var PROTECTED = '.hero-ctas a, a[href="#request-assessment"], #ghl-assessment-form, .visit-cta a, .faq-item summary, .site-footer a, .quick-list a, .aud .text-link, .yours-note a, .greet a, .greet button, .process-foot a, .faq-grid .text-link';
+  function overlaps(a, b){ return !(a.right <= b.left || a.left >= b.right || a.bottom <= b.top || a.top >= b.bottom); }
+  function coversProtected(el){
+    var r = el.getBoundingClientRect(); var pad = 6;
+    r = { left:r.left - pad, right:r.right + pad, top:r.top - pad, bottom:r.bottom + pad };
+    var list = document.querySelectorAll(PROTECTED);
+    for (var i = 0; i < list.length; i++){
+      var b = list[i].getBoundingClientRect();
+      if (b.width && b.height && b.bottom > 0 && b.top < window.innerHeight && overlaps(r, b)) return true;
+    }
+    return false;
+  }
+  function updateTuck(){
+    // Full card: hidden temporarily (never dismissed) while the menu is open or it would cover a key control.
+    if (panel && !panel.hidden){
+      if (panel.contains(document.activeElement)) panel.classList.remove('is-tucked');
+      else {
+        panel.classList.remove('is-tucked');
+        panel.classList.toggle('is-tucked', !menu.hidden || coversProtected(panel));
+      }
+    }
+    // Pill: only while collapsed and the invitation is still active. It takes the bottom-right slot, or the
+    // bottom-left slot when that one is clear, and steps aside when neither is clear of controls, cards or copy.
+    if (collapsed && !inviteActive()){ collapsed = false; pill.hidden = true; }
+    placePill();
+  }
+  var PILL_AVOID_BLOCKS = '.aud, .step-card, .addon, .note, .profile, .faq-item, .form-ph, .quick-list a, .ph, .visit-steps li, .principles li, .yours-note';
+  var PILL_AVOID_TEXT = 'h1, h2, h3, p, summary, a, button:not(.welcome-pill), label, .hc-title, .hc-desc';
+  function lineHit(el, r){
+    var b = el.getBoundingClientRect();
+    if (!b.width || !b.height || !overlaps(r, b)) return false;
+    var rng = document.createRange(); rng.selectNodeContents(el);
+    var lines = rng.getClientRects();
+    for (var i = 0; i < lines.length; i++){ if (lines[i].width && overlaps(r, lines[i])) return true; }
+    return false;
+  }
+  function slotClear(r){
+    var pad = 8; r = { left:r.left - pad, right:r.right + pad, top:r.top - pad, bottom:r.bottom + pad };
+    var i, b, list = document.querySelectorAll(PROTECTED + ', ' + PILL_AVOID_BLOCKS);
+    for (i = 0; i < list.length; i++){ b = list[i].getBoundingClientRect(); if (b.width && b.height && overlaps(r, b)) return false; }
+    list = document.querySelectorAll(PILL_AVOID_TEXT);
+    for (i = 0; i < list.length; i++){ if (!panel.contains(list[i]) && lineHit(list[i], r)) return false; }
+    return true;
+  }
+  var pillShowTimer = null;
+  function placePill(){
+    if (pill.hidden) return;
+    if (pill.contains(document.activeElement)){ pill.classList.remove('is-tucked'); return; }
+    if (!menu.hidden){ clearTimeout(pillShowTimer); pill.classList.add('is-tucked'); return; }
+    var wasLeft = pill.classList.contains('slot-left');
+    pill.classList.remove('slot-left');
+    var right = pill.getBoundingClientRect();
+    var ok = slotClear(right), left = false;
+    if (!ok){
+      var w = right.width, gap = right.left - (window.innerWidth - right.right); // mirror the right offset
+      var lr = { left: window.innerWidth - right.right, right: window.innerWidth - right.right + w, top: right.top, bottom: right.bottom };
+      if (slotClear(lr)){ ok = true; left = true; }
+    }
+    pill.classList.toggle('slot-left', ok ? left : wasLeft);
+    if (!ok){ clearTimeout(pillShowTimer); pill.classList.add('is-tucked'); return; }
+    // Appear only once the spot has stayed clear briefly, so it does not flicker while scrolling.
+    if (pill.classList.contains('is-tucked')){
+      clearTimeout(pillShowTimer);
+      pillShowTimer = setTimeout(function(){ if (!pill.hidden && menu.hidden){ updateTuck(); if (pillClearNow()) pill.classList.remove('is-tucked'); } }, 350);
+    }
+  }
+  function pillClearNow(){ return slotClear(pill.getBoundingClientRect()); }
+  var tuckQueued = false;
+  function queueTuck(){ if (tuckQueued) return; tuckQueued = true; requestAnimationFrame(function(){ tuckQueued = false; maybeCollapse(); updateTuck(); }); }
+  window.addEventListener('scroll', queueTuck, { passive:true });
+  window.addEventListener('resize', queueTuck);
+  panel.addEventListener('focusin', function(){ panel.classList.remove('is-tucked'); });
+
+  // ---------- Single-page anchors ----------
+  var LEGACY = {
+    '#request': '#request-assessment',
+    '#page-02-homeowners-ranchettes': '#audience-homeowners',
+    '#page-03-orchards-small-growers': '#audience-orchards',
+    '#page-04-commercial-hoa-landscapes': '#audience-commercial',
+    '#page-05-municipal-campus-landscapes': '#audience-municipal'
+  };
+  function targetFor(hash){
+    if (!hash || hash === '#') return null;
+    if (LEGACY[hash]) hash = LEGACY[hash];
+    try { return document.querySelector(hash); } catch(e){ return null; }
+  }
+  function focusTarget(el){
+    var f = el.querySelector('h1, h2, h3') || el;
+    if (!f.hasAttribute('tabindex') && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA|SUMMARY)$/.test(f.tagName)) f.setAttribute('tabindex', '-1');
+    try { f.focus({ preventScroll:true }); } catch(e){}
+  }
+  // In-page links: let the browser scroll (scroll-margin keeps targets clear of the sticky header),
+  // then move keyboard focus to the section heading.
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]'); if (!a) return;
+    var hash = a.getAttribute('href'); var el = targetFor(hash); if (!el) return;
+    if (LEGACY[hash]){ e.preventDefault(); history.pushState(null, '', LEGACY[hash]); el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }
+    setTimeout(function(){ focusTarget(el); }, 0);
+  });
+  // Hash URLs: correct the landing position once fonts and layout settle; map retired hashes.
+  function landOnHash(){
+    var h = location.hash; var el = targetFor(h); if (!el) return;
+    if (LEGACY[h]) history.replaceState(null, '', LEGACY[h]);
+    var html = document.documentElement, prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto'; el.scrollIntoView(); html.style.scrollBehavior = prev;
+  }
+  if (location.hash){
+    landOnHash();
+    var settle = function(){ landOnHash(); queueTuck(); };
+    try { (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function(){ setTimeout(settle, 60); }); } catch(e){ setTimeout(settle, 300); }
+    window.addEventListener('load', function(){ setTimeout(settle, 30); });
+  }
+  window.addEventListener('hashchange', function(){ if (LEGACY[location.hash]) landOnHash(); });
+
+  // FAQ: compact on mobile; first answer open on wider screens
+  try {
+    if (window.matchMedia('(min-width: 861px)').matches){
+      var first = document.querySelector('.faq-item');
+      if (first) first.open = true;
+    }
+  } catch(e){}
+})();
+</script>
+
+</body></html>
