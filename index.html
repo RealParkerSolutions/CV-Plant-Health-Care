@@ -605,6 +605,23 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 .form-ph-label{display:inline-flex; align-items:center; gap:8px; justify-self:start; padding:7px 11px; border-radius:7px; background:rgba(247,243,232,.12); color:var(--cream); font-size:.6875rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; line-height:1.35}
 .form-ph-label svg{width:14px; height:14px; flex:none}
 @media (max-width: 560px){ .ghl-slot{min-height:340px} }
+/* Assessment form (feeds GoHighLevel, tag: cvphc) */
+.assess-form{display:grid; gap:14px; align-content:start; padding:clamp(20px,3vw,32px); border-radius:var(--radius-lg,20px); background:rgba(247,243,232,.06); border:1px solid rgba(247,243,232,.14)}
+.af-title{margin:0; font-weight:600; font-size:1.25rem; color:var(--cream)}
+.af-row{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.af-field{display:grid; gap:6px; font-size:.875rem; font-weight:500; color:rgba(247,243,232,.88)}
+.af-field em{font-style:normal; color:rgba(247,243,232,.6); font-weight:400}
+.af-field input,.af-field select,.af-field textarea{font:inherit; font-size:1rem; font-weight:400; color:#14231C; background:#FBF9F3; border:1px solid rgba(247,243,232,.4); border-radius:10px; padding:11px 12px; min-height:46px; width:100%; box-sizing:border-box}
+.af-field textarea{resize:vertical; min-height:84px}
+.af-field input::placeholder,.af-field textarea::placeholder{color:#7A837D; opacity:1}
+.af-field input:focus-visible,.af-field select:focus-visible,.af-field textarea:focus-visible{outline:3px solid var(--clay); outline-offset:1px}
+.af-submit{justify-self:start; cursor:pointer}
+.af-note{margin:0; font-size:.8125rem; line-height:1.55; color:rgba(247,243,232,.7)}
+.af-status{margin:0; font-weight:600; color:var(--cream); min-height:1.2em}
+.af-status.is-error{color:#F2B8A2}
+.af-hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
+@media (max-width: 560px){ .af-row{grid-template-columns:1fr} .af-submit{justify-self:stretch} }
+
 @media (max-width: 860px){
   .final-grid{grid-template-columns:1fr}
 }
@@ -623,6 +640,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 .foot-col a{display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-size:var(--fs-small); color:rgba(247,243,232,.78)}
 .foot-col a:hover{color:var(--cream); text-decoration:underline; text-underline-offset:3px}
 .foot-bottom{margin-top:clamp(2rem, 1.5rem + 2vw, 3rem); padding-top:1.5rem; border-top:1px solid rgba(247,243,232,.14); display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; font-size:.875rem}
+.foot-link{color:rgba(247,243,232,.85); font-size:.8125rem; text-decoration:underline; text-underline-offset:3px}
 .foot-ph{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:7px; border:1px dashed rgba(247,243,232,.35); color:rgba(247,243,232,.75); font-size:.75rem; font-weight:500; line-height:1.4}
 .foot-area{display:inline-flex; align-items:center; gap:8px}
 .foot-area svg{width:16px; height:16px; color:var(--clay-on-dark); flex:none}
@@ -1198,19 +1216,36 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
       <p>Before you replace a tree, a planting or an orchard block, get a clearer picture of the conditions it's growing in. We'll look, explain what we find and help you decide what comes next.</p>
     </div>
     <div class="ghl-slot" id="ghl-assessment-form" data-ghl-slot="assessment-form">
-      <!-- GHL ASSESSMENT FORM — INSERT PRODUCTION FORM HERE -->
-      <!-- When the production form is inserted: remove the .form-ph placeholder below,
-           keep this wrapper (it reserves height so the page does not jump), and, if the form
-           renders in this document, call CVPHCVisitor.prefill(formElement, fieldMap) to prefill
-           visible, editable First name / Property type fields. See the shared visitor-profile notes. -->
-      <div class="form-ph" role="note" aria-label="Form placeholder: assessment request">
-        <span class="form-ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Form placeholder — Assessment request</span>
-        <div class="form-ph-body">
-          <svg class="form-ph-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="11" y="7" width="26" height="34" rx="3.5"/><path d="M18 7v-1.5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2V7"/><path d="M17 17h14M17 23h14M17 29h8"/><path d="M33 35c0-4 2.4-6.6 6-7-0.2 3.8-2.6 6.4-6 7z"/></svg>
-          <p class="form-ph-title">The assessment request form will live here.</p>
-          <p class="form-ph-text">Reserved for the production GoHighLevel form. Fields, consent language and submission are not connected yet.</p>
+      <!-- Assessment form: posts to the shared lead endpoint (tabariparker.com/api/lead), which creates the
+           contact in GoHighLevel tagged "cvphc". Prefilled from the visitor profile below. -->
+      <form class="assess-form" id="assess-form" action="https://tabariparker.com/api/lead" method="post" novalidate>
+        <input type="hidden" name="form_type" value="cvphc">
+        <div class="af-hp" aria-hidden="true"><label>Company website <input type="text" name="company_url" tabindex="-1" autocomplete="off"></label></div>
+        <p class="af-title">Request an assessment</p>
+        <div class="af-row">
+          <label class="af-field"><span>First name</span><input type="text" name="first_name" autocomplete="given-name" placeholder="e.g. Brian" required></label>
+          <label class="af-field"><span>Last name</span><input type="text" name="last_name" autocomplete="family-name"></label>
         </div>
-      </div>
+        <div class="af-row">
+          <label class="af-field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel"></label>
+          <label class="af-field"><span>Email</span><input type="email" name="email" autocomplete="email"></label>
+        </div>
+        <div class="af-row">
+          <label class="af-field"><span>Property type</span>
+            <select name="property_type">
+              <option value="">Choose one</option>
+              <option value="home-ranchette">Home / Ranchette</option>
+              <option value="orchard-grower">Orchard / Grower</option>
+              <option value="commercial-hoa">Commercial / HOA</option>
+              <option value="campus-public">Campus / Public Landscape</option>
+            </select></label>
+          <label class="af-field"><span>City</span><input type="text" name="city" autocomplete="address-level2" placeholder="e.g. Clovis"></label>
+        </div>
+        <label class="af-field"><span>What's going on? <em>(optional)</em></span><textarea name="message" rows="3" placeholder="e.g. Two oaks dropping leaves early, soil looks hard and dry"></textarea></label>
+        <button type="submit" class="btn btn-primary af-submit">Request my assessment</button>
+        <p class="af-note">Add a phone number or email so we can reach you. We'll follow up by call or email to schedule. We don't send marketing texts from this form.</p>
+        <p class="af-status" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -1256,8 +1291,8 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
     </div>
     <div class="foot-bottom">
       <span class="foot-area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Fresno, Clovis and the Central Valley</span>
-      <span class="foot-ph">Placeholder: phone, email and contact details pending</span>
-      <span class="foot-ph">Placeholder: privacy and legal links pending</span>
+      <a class="foot-link" href="#request-assessment">Request an assessment</a>
+      <a class="foot-link" href="privacy.html">Privacy Policy</a>
     </div>
   </div>
 </footer>
@@ -1704,4 +1739,30 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 })();
 </script>
 
+
+<script id="cvphc-assess-form">
+(function(){
+  var form = document.getElementById('assess-form'); if (!form) return;
+  var status = form.querySelector('.af-status'), btn = form.querySelector('.af-submit');
+  try { if (window.CVPHCVisitor) CVPHCVisitor.prefill(form, { firstName:'first_name', propertyType:'property_type' }); } catch(e){}
+  var q = new URLSearchParams(location.search);
+  if (q.get('sent') === '1') status.textContent = "Thanks! We'll reach out shortly to schedule your assessment.";
+  if (q.get('sent') === '0') { status.textContent = 'Something went wrong. Please try again.'; status.classList.add('is-error'); }
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var fn = form.first_name.value.trim(), ph = form.phone.value.trim(), em = form.email.value.trim();
+    status.classList.remove('is-error');
+    if (!fn || (!ph && !em)) { status.textContent = 'Please add your first name and a phone number or email.'; status.classList.add('is-error'); return; }
+    btn.disabled = true; status.textContent = 'Sending...';
+    fetch(form.action, { method:'POST', body:new FormData(form), headers:{ 'Accept':'application/json' } })
+      .then(function(r){ return r.json().catch(function(){ return { ok:false }; }); })
+      .then(function(d){
+        if (d && d.ok) { form.reset(); status.textContent = "Thanks! We'll reach out shortly to schedule your assessment."; }
+        else { status.textContent = (d && d.message) || 'Something went wrong. Please try again.'; status.classList.add('is-error'); }
+      })
+      .catch(function(){ status.textContent = 'Something went wrong. Please try again.'; status.classList.add('is-error'); })
+      .then(function(){ btn.disabled = false; });
+  });
+})();
+</script>
 </body></html>
