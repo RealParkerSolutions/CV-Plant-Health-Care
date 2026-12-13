@@ -629,7 +629,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 
 /* ========== 12. Footer ========== */
 .site-footer{background:var(--charcoal); color:rgba(247,243,232,.82); padding-block:clamp(3rem, 2rem + 3vw, 4.5rem) 2rem}
-.foot-grid{display:grid; grid-template-columns:minmax(0,1.3fr) repeat(3, minmax(0,1fr)); gap:clamp(1.5rem, 1rem + 2vw, 3rem)}
+.foot-grid{display:grid; grid-template-columns:minmax(0,1.3fr) repeat(4, minmax(0,1fr)); gap:clamp(1.5rem, 1rem + 2vw, 3rem)}
 .foot-brand{display:grid; gap:.9rem; align-content:start; min-width:0}
 .foot-brand .wordmark{color:var(--cream)}
 .foot-brand .wordmark .wm-top{color:var(--sage-light)}
@@ -641,6 +641,8 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 .foot-col a{display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-size:var(--fs-small); color:rgba(247,243,232,.78)}
 .foot-col a:hover{color:var(--cream); text-decoration:underline; text-underline-offset:3px}
 .foot-bottom{margin-top:clamp(2rem, 1.5rem + 2vw, 3rem); padding-top:1.5rem; border-top:1px solid rgba(247,243,232,.14); display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; font-size:.875rem}
+.foot-col a[href^="mailto"]{overflow-wrap:anywhere;word-break:break-word}
+.final-contact{margin-top:18px;font-weight:500}.final-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .foot-link{color:rgba(247,243,232,.85); font-size:.8125rem; text-decoration:underline; text-underline-offset:3px}
 .foot-ph{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:7px; border:1px dashed rgba(247,243,232,.35); color:rgba(247,243,232,.75); font-size:.75rem; font-weight:500; line-height:1.4}
 .foot-area{display:inline-flex; align-items:center; gap:8px}
@@ -1202,6 +1204,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
       <p class="eyebrow">Start with an assessment</p>
       <h2 class="h2" id="final-title">Find out what's happening below the surface.</h2>
       <p>Before you replace a tree, a planting or an orchard block, get a clearer picture of the conditions it's growing in. We'll look, explain what we find and help you decide what comes next.</p>
+      <p class="final-contact">Prefer to talk? Call <a href="tel:+15595120724">(559) 512-0724</a> or email <a href="mailto:cvplanthealthcare@gmail.com">cvplanthealthcare@gmail.com</a>.</p>
     </div>
     <div class="ghl-slot" id="ghl-assessment-form" data-ghl-slot="assessment-form">
       <!-- Assessment form: posts to the shared lead endpoint (tabariparker.com/api/lead), which creates the
@@ -1231,7 +1234,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
         </div>
         <label class="af-field"><span>What's going on? <em>(optional)</em></span><textarea name="message" rows="3" placeholder="e.g. Two oaks dropping leaves early, soil looks hard and dry"></textarea></label>
         <button type="submit" class="btn btn-primary af-submit">Request my assessment</button>
-        <p class="af-note">Add a phone number or email so we can reach you. We'll follow up by call or email to schedule. We don't send marketing texts from this form.</p>
+        <p class="af-note">Add a phone number or email so we can reach you. We'll follow up by call or email to schedule, or call us at (559) 512-0724. We don't send marketing texts from this form.</p>
         <p class="af-status" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -1274,6 +1277,13 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
         <ul>
           <li><a href="#how-it-works">How It Works</a></li>
           <li><a href="#request-assessment">Request an Assessment</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+15595120724">(559) 512-0724</a></li>
+          <li><a href="mailto:cvplanthealthcare@gmail.com">cvplanthealthcare@gmail.com</a></li>
         </ul>
       </div>
     </div>
