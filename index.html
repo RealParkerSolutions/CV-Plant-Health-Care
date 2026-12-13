@@ -126,6 +126,7 @@ a{color:inherit}
     linear-gradient(160deg, var(--ph-a), var(--ph-b));
   display:flex; align-items:flex-end; max-width:100%;
 }
+.ph.has-img{padding:0;background:none}.ph.has-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .ph-icon{position:absolute; top:50%; left:50%; width:44px; height:44px; transform:translate(-50%,-60%); color:rgba(255,255,255,.7)}
 .ph-label{
   position:relative; margin:14px; padding:7px 11px 7px 9px; border-radius:7px;
@@ -735,10 +736,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
         </div>
       </div>
       <div class="hero-photo">
-        <div class="ph" role="img" aria-label="Photo placeholder: mature Central Valley tree">
-          <svg class="ph-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 44V27"/><path d="M24 34l-6-5M24 31l6-5"/><path d="M14 27c-5 0-8-4-7-8 1-3 4-5 7-4 0-5 4-9 10-9s10 4 10 9c3-1 6 1 7 4 1 4-2 8-7 8z"/><path d="M14 44h20"/></svg>
-          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Mature Central Valley tree</span>
-        </div>
+        <div class="ph has-img"><img src="assets/hero-oak.jpg" alt="A mature valley oak with mulched root zone on a Central Valley property" loading="eager" decoding="async"></div>
       </div>
     </div>
   </div>
@@ -1068,9 +1066,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
     <div class="aud-grid">
       <!-- Route to Page 02 (destination not yet built) -->
       <article class="aud aud-res anchor" id="audience-homeowners">
-        <div class="ph" role="img" aria-label="Photo placeholder: residential mature trees">
-          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Residential mature trees</span>
-        </div>
+        <div class="ph has-img"><img src="assets/residential.jpg" alt="A tree-lined residential street with mature shade trees" loading="lazy" decoding="async"></div>
         <div class="aud-body">
           <span class="aud-flag">Your property type</span>
           <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Homeowners &amp; Ranchettes</p>
@@ -1081,9 +1077,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
       </article>
       <!-- Route to Page 03 (destination not yet built) -->
       <article class="aud aud-orc anchor" id="audience-orchards">
-        <div class="ph" role="img" aria-label="Photo placeholder: orchard rows">
-          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Orchard rows</span>
-        </div>
+        <div class="ph has-img"><img src="assets/orchard.jpg" alt="Rows of young orchard trees in the Central Valley" loading="lazy" decoding="async"></div>
         <div class="aud-body">
           <span class="aud-flag">Your property type</span>
           <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="8" r="3"/><circle cx="18" cy="8" r="3"/><path d="M6 11v9M18 11v9M2 20h20"/><path d="M12 14v6"/><circle cx="12" cy="12" r="2"/></svg>Orchards &amp; Small Growers</p>
@@ -1094,9 +1088,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
       </article>
       <!-- Route to Page 04 (destination not yet built) -->
       <article class="aud aud-com anchor" id="audience-commercial">
-        <div class="ph" role="img" aria-label="Photo placeholder: commercial or HOA landscape">
-          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Commercial / HOA landscape</span>
-        </div>
+        <div class="ph has-img"><img src="assets/commercial.jpg" alt="A commercial landscape with drought-tolerant plantings and shade trees" loading="lazy" decoding="async"></div>
         <div class="aud-body">
           <span class="aud-flag">Your property type</span>
           <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg>Commercial / HOA Landscapes</p>
@@ -1107,9 +1099,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
       </article>
       <!-- Route to Page 05 (destination not yet built) -->
       <article class="aud aud-mun anchor" id="audience-municipal">
-        <div class="ph" role="img" aria-label="Photo placeholder: campus or public landscape">
-          <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Campus / public landscape</span>
-        </div>
+        <div class="ph has-img"><img src="assets/campus.jpg" alt="A campus walking path lined with mature oaks and sycamores" loading="lazy" decoding="async"></div>
         <div class="aud-body">
           <span class="aud-flag">Your property type</span>
           <p class="aud-name"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg>Municipal / Campus Landscapes</p>
@@ -1127,9 +1117,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
   <span class="deco deco-soil"></span>
   <div class="wrap">
     <div class="place-photo">
-      <div class="ph" role="img" aria-label="Photo placeholder: Central Valley landscape">
-        <span class="ph-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Photo placeholder — Central Valley landscape</span>
-      </div>
+      <div class="ph has-img"><img src="assets/valley.jpg" alt="Central Valley orchards and oaks with the Sierra foothills in the distance" loading="lazy" decoding="async"></div>
     </div>
     <div class="place-grid">
       <div class="head">
