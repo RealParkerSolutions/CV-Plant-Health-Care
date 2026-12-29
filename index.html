@@ -35,7 +35,23 @@
     { "@type": "City", "name": "Clovis, CA" },
     { "@type": "Place", "name": "Central Valley, California" }
   ],
-  "knowsAbout": ["Tree health", "Soil health", "Root-zone conditions", "Orchard establishment"]
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }],
+  "knowsAbout": ["Tree health", "Soil health", "Root-zone conditions", "Orchard establishment"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Plant and soil health care services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tree & Soil Health Assessment", "description": "An on-site review of the plant, soil, root zone, irrigation and site to identify likely contributing conditions." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Deep-Root Biological Soil Treatment", "description": "A biological treatment applied to the root zone, recommended only when the assessment supports it." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seasonal Tree & Soil Health Program", "description": "Recurring observation and follow-up through the year for properties that benefit from ongoing care." } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New Tree & Orchard Establishment", "description": "Biological soil support for young trees and new orchard blocks while they establish." } }
+    ]
+  }
 }
 </script>
 <script type="application/ld+json">
@@ -693,6 +709,7 @@ input[name="firstName"]::placeholder{color:#7A837D; opacity:1; font-weight:400}
 .foot-col h2{font-size:var(--fs-eyebrow); font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--cream); margin-bottom:.75rem}
 .foot-col ul{list-style:none; margin:0; padding:0; display:grid; gap:2px}
 .foot-col a{display:inline-flex; align-items:center; min-height:40px; text-decoration:none; font-size:var(--fs-small); color:rgba(247,243,232,.78)}
+.foot-hours{display:flex; align-items:center; min-height:40px; font-size:var(--fs-small); color:rgba(247,243,232,.78)}
 .foot-col a:hover{color:var(--cream); text-decoration:underline; text-underline-offset:3px}
 .foot-bottom{margin-top:clamp(2rem, 1.5rem + 2vw, 3rem); padding-top:1.5rem; border-top:1px solid rgba(247,243,232,.14); display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; font-size:.875rem}
 .final-contact{margin-top:18px;font-weight:500}.final-contact a{color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
@@ -1414,6 +1431,7 @@ html.has-bar .welcome-pill{bottom:calc(var(--bar-h, 72px) + 12px)}
         <ul>
           <li><a href="tel:+15595120724">(559) 512-0724</a></li>
           <li><a href="mailto:cvplanthealthcare@gmail.com">cvplanthealthcare@<wbr>gmail.com</a></li>
+          <li class="foot-hours">Mon–Sat, 8am–5pm</li>
         </ul>
       </div>
     </div>
