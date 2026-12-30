@@ -7,7 +7,9 @@
 <meta name="description" content="Plant and soil health care for trees, landscapes and orchards. We assess root-zone and site conditions before removal or replacement. Serving Fresno, Clovis and the Central Valley.">
 <meta name="theme-color" content="#184A3A">
 <meta name="format-detection" content="telephone=no">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23184A3A'/%3E%3Cpath d='M32 10c11 9 15 22 8 33-3 4-5 6-8 9-3-3-5-5-8-9-7-11-3-24 8-33z' fill='%237E9873'/%3E%3Cpath d='M32 16v38' stroke='%23F7F3E8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://cvplanthealthcare.com/">
 <meta property="og:url" content="https://cvplanthealthcare.com/">
 <meta property="og:image" content="https://cvplanthealthcare.com/assets/share.jpg">
@@ -37,6 +39,7 @@
   "email": "cvplanthealthcare@gmail.com",
   "url": "https://cvplanthealthcare.com/",
   "image": "https://cvplanthealthcare.com/assets/share.jpg",
+  "logo": "https://cvplanthealthcare.com/assets/logo/cvphc-logo-icon-512.png",
   "areaServed": [
     { "@type": "City", "name": "Fresno, CA" },
     { "@type": "City", "name": "Clovis, CA" },
@@ -219,7 +222,15 @@ a{color:inherit}
   border-bottom:1px solid var(--line);
 }
 .header-inner{display:flex; align-items:center; gap:24px; min-height:var(--header-h)}
-.wordmark{display:inline-flex; flex-direction:column; text-decoration:none; color:var(--green); line-height:1.1; margin-right:auto; padding-block:6px}
+.wordmark{display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:var(--green); line-height:1.1; margin-right:auto; padding-block:6px; min-width:0}
+.wordmark .wm-text{display:flex; flex-direction:column; min-width:0}
+.wm-mark{width:42px; height:42px; flex:none; --mk-c:var(--green); --mk-v1:var(--sage); --mk-v2:var(--sage-ink); --mk-dot:var(--clay)}
+.wm-mark .mk-c{fill:none; stroke:var(--mk-c); stroke-width:13; stroke-linecap:round}
+.wm-mark .mk-v1{fill:var(--mk-v1)} .wm-mark .mk-v2{fill:var(--mk-v2)} .wm-mark .mk-dot{fill:var(--mk-dot)}
+.foot-brand .wm-mark{width:48px; height:48px; --mk-c:var(--cream); --mk-v1:var(--sage-light); --mk-v2:var(--sage); --mk-dot:var(--clay-on-dark)}
+@media (max-width: 420px){ .wm-mark{width:34px; height:34px} .wordmark{gap:8px} }
+.wordmark .wm-top{white-space:nowrap}
+@media (max-width: 360px){ .site-header .wm-mark{display:none} }
 .wordmark .wm-top{font-size:.6875rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--sage-ink)}
 .wordmark .wm-main{font-size:1.125rem; font-weight:700; letter-spacing:-.01em}
 .nav{display:flex; align-items:center; gap:4px}
@@ -817,8 +828,9 @@ html.has-bar .welcome-pill{bottom:calc(var(--bar-h, 72px) + 12px)}
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="wordmark" href="#top" aria-label="Central Valley Plant Health Care, home">
-      <span class="wm-top">Central Valley</span>
-      <span class="wm-main">Plant Health Care</span>
+      <svg class="wm-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="mk-c" d="M92 30 A42 42 0 1 0 92 90"/><path class="mk-v1" d="M64 88 C62 70 68 52 86 40 C92 60 84 78 64 88 Z"/><path class="mk-v2" d="M64 88 C66 70 60 52 42 40 C36 60 44 78 64 88 Z"/><circle class="mk-dot" cx="64" cy="98" r="4.5"/></svg>
+      <span class="wm-text"><span class="wm-top">Central Valley</span>
+      <span class="wm-main">Plant Health Care</span></span>
     </a>
     <nav class="nav" aria-label="Primary">
       <div class="nav-drop">
@@ -1403,8 +1415,9 @@ html.has-bar .welcome-pill{bottom:calc(var(--bar-h, 72px) + 12px)}
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="wordmark" href="#top" aria-label="Central Valley Plant Health Care, back to top">
-          <span class="wm-top">Central Valley</span>
-          <span class="wm-main">Plant Health Care</span>
+          <svg class="wm-mark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path class="mk-c" d="M92 30 A42 42 0 1 0 92 90"/><path class="mk-v1" d="M64 88 C62 70 68 52 86 40 C92 60 84 78 64 88 Z"/><path class="mk-v2" d="M64 88 C66 70 60 52 42 40 C36 60 44 78 64 88 Z"/><circle class="mk-dot" cx="64" cy="98" r="4.5"/></svg>
+          <span class="wm-text"><span class="wm-top">Central Valley</span>
+          <span class="wm-main">Plant Health Care</span></span>
         </a>
         <p>Plant and soil health care for trees, landscapes and orchards in Fresno, Clovis and the Central Valley.</p>
       </div>
