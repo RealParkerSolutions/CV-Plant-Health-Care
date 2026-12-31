@@ -253,3 +253,10 @@ a{color:inherit}
 .fig-pair figcaption{grid-column:1 / -1}
 .fig-pair figcaption, .fig-wide figcaption{font-size:.8125rem; color:var(--muted); margin-top:.2rem}
 @media (max-width: 520px){ .fig-pair{grid-template-columns:1fr} }
+
+.draft-bar{background:var(--clay); color:#fff; font-size:var(--fs-small); padding:10px 0}
+.fig-pair.square img{aspect-ratio:1/1}
+.hero-pair{margin-top:0}
+.tagged{position:relative}
+.tag{position:absolute; left:10px; top:10px; z-index:1; background:rgba(18,58,45,.88); color:var(--cream); font-size:.75rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; padding:4px 10px; border-radius:999px}
+@media (max-width: 520px){ .hero-pair{grid-template-columns:1fr 1fr} }
