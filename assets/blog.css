@@ -245,3 +245,11 @@ a{color:inherit}
 .cta-box p{margin:0; color:var(--muted)}
 .cta-actions{display:flex; flex-wrap:wrap; gap:12px}
 @media (max-width: 480px){ .cta-actions .btn{width:100%} }
+
+.post-figure figcaption{max-width:68ch}
+.fig-pair, .fig-wide{margin:1.6em 0 1.8em}
+.fig-pair{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.fig-pair img, .fig-wide img{display:block; width:100%; height:auto; aspect-ratio:2/1; object-fit:cover; border-radius:var(--radius)}
+.fig-pair figcaption{grid-column:1 / -1}
+.fig-pair figcaption, .fig-wide figcaption{font-size:.8125rem; color:var(--muted); margin-top:.2rem}
+@media (max-width: 520px){ .fig-pair{grid-template-columns:1fr} }
